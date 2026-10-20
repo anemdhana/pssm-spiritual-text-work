@@ -1,0 +1,229 @@
+{
+  "playlist_id": "PLBCD1D6FDB1CD3B53",
+  "finished_at": "2026-09-12T04:32:21.444064+00:00",
+  "output_dir": "C:\\Users\\dhana\\GitHub\\pssm-spiritual-text-work\\scripts\\playlist_transcripts_PLBCD1D6FDB1CD3B53",
+  "totals": {
+    "total": 19,
+    "saved": 2,
+    "skipped": 14,
+    "disabled": 3,
+    "missing": 0,
+    "audio_saved": 0,
+    "audio_skipped": 0,
+    "audio_failed": 0,
+    "unavailable": 0,
+    "blocked": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "index": 1,
+      "video_id": "Lb3vp8W3gZ4",
+      "title": "Buddhudu Ashtanga Yogam by Brahmarshi Patriji",
+      "status": "disabled",
+      "message": "Captions are disabled for this video",
+      "output_file": null,
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 2,
+      "video_id": "FBPqNT3TseQ",
+      "title": "\"Sadananda Yogi\" by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\002_FBPqNT3TseQ_Sadananda Yogi_ by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 3,
+      "video_id": "EAlUHX3RRS0",
+      "title": "Adhyatmika Shastram by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\003_EAlUHX3RRS0_Adhyatmika Shastram by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 4,
+      "video_id": "fnTV-b8UWzc",
+      "title": "Appo Deepo Bhava by Brahmarshi Patriji",
+      "status": "disabled",
+      "message": "Captions are disabled for this video",
+      "output_file": null,
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 5,
+      "video_id": "5uag_qYLZ4k",
+      "title": "Pyramid Adbutha Shakti by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\005_5uag_qYLZ4k_Pyramid Adbutha Shakti by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 6,
+      "video_id": "v50GFkYvWrE",
+      "title": "Patanjali Dhyana Shastram by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\006_v50GFkYvWrE_Patanjali Dhyana Shastram by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 7,
+      "video_id": "5n8-7BbIhjg",
+      "title": "\"Tritatvam - Part 1\" by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\007_5n8-7BbIhjg_Tritatvam - Part 1_ by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 8,
+      "video_id": "YGrjmS6ItIo",
+      "title": "Chaturvidha Purushartha by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\008_YGrjmS6ItIo_Chaturvidha Purushartha by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 9,
+      "video_id": "IIqz2AYP2no",
+      "title": "\"Tritatvam - Part 2\" by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\009_IIqz2AYP2no_Tritatvam - Part 2_ by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 10,
+      "video_id": "47FjyVxU3c0",
+      "title": "\"Satyameva Jayate\" by Brahmarshi Patriji",
+      "status": "disabled",
+      "message": "Captions are disabled for this video",
+      "output_file": null,
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 11,
+      "video_id": "x5GnruvgAZc",
+      "title": "\"Acharalu Antararthalu\" by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\011_x5GnruvgAZc_Acharalu Antararthalu_ by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 12,
+      "video_id": "ReSsLMvSTS8",
+      "title": "\"Adhyatmika Shastram\" by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\012_ReSsLMvSTS8_Adhyatmika Shastram_ by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 13,
+      "video_id": "ImLmVjWrSJ4",
+      "title": "\"Jnana Yogam\" by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\013_ImLmVjWrSJ4_Jnana Yogam_ by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 14,
+      "video_id": "CPEcILs-or4",
+      "title": "\"Dhyanam - Anapanasati - Part - 1\" - Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\014_CPEcILs-or4_Dhyanam - Anapanasati - Part - 1_ - Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 15,
+      "video_id": "X52lLPfb2eM",
+      "title": "\"Dhyanam Valla Labhalu\" - Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\015_X52lLPfb2eM_Dhyanam Valla Labhalu_ - Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 16,
+      "video_id": "ZaSgtlaVHS4",
+      "title": "Yogi Vemana by Brahmarshi Patriji",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\016_ZaSgtlaVHS4_Yogi Vemana by Brahmarshi Patriji.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 17,
+      "video_id": "WfBVwXvki5w",
+      "title": "Siddhi Buddhi || Brahmarshi Pitamaha Patriji Message || August 24th",
+      "status": "skipped",
+      "message": "Transcript already exists",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\017_WfBVwXvki5w_Siddhi Buddhi __ Brahmarshi Pitamaha Patriji Message __ August 24th.txt",
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 18,
+      "video_id": "mtKbgITSerc",
+      "title": "Lankanam Parama Aushadham | 9 Sutras for Total Health (Telugu) | Brahmarshi Pitamaha Patriji",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\018_mtKbgITSerc_Lankanam Parama Aushadham _ 9 Sutras for Total Health (Telugu) _ Brahmarshi Pita.txt",
+      "language": "hi",
+      "segment_count": 780,
+      "audio_file": null
+    },
+    {
+      "index": 19,
+      "video_id": "MjJj7Y58RnA",
+      "title": "Pyramid Sajjana Sangatyam Movement (PSSM) | Brahmarshi Pitamaha Patriji",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBCD1D6FDB1CD3B53\\019_MjJj7Y58RnA_Pyramid Sajjana Sangatyam Movement (PSSM) _ Brahmarshi Pitamaha Patriji.txt",
+      "language": "en",
+      "segment_count": 25,
+      "audio_file": null
+    }
+  ]
+}

@@ -1,6 +1,9 @@
-# Blogger publish settings (used by scripts/publish_to_blogger.py)
-# Find your numeric Blog ID in Blogger dashboard > Settings.
-blog_id=
+# Blogger publish/sync settings
+#   python scripts/publish_to_blogger.py <Author>/<YYYY-MM-DD>
+#   python scripts/sync_blogger_posts.py
+#
+# Dashboard: https://www.blogger.com/blog/posts/3857376615755631581
+blog_id=3857376615755631581
 
 # Paths below are relative to the repo root; only override if you moved them.
 # client_secret_path=config/blogger-client-secret.json

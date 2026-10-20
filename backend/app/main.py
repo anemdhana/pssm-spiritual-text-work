@@ -10,7 +10,7 @@ import threading
 from pathlib import Path
 
 import requests
-from fastapi import FastAPI, Query, WebSocket, WebSocketDisconnect
+from fastapi import FastAPI, Query, Request, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, StreamingResponse
 
@@ -46,6 +46,7 @@ VLC_PLAYER_HINT_URL = "udp://@127.0.0.1:1234"
 VLC_STREAM_STATE: dict[str, object] = {
     "process": None,
     "active": False,
+    "lock": threading.Lock(),
 }
 
 
@@ -106,12 +107,28 @@ def _drawtext_safe_path(path: Path) -> str:
     return safe.replace(":", "\\:")
 
 
+def _resolve_drawtext_fontfile() -> str | None:
+    windir = Path(os.environ.get("WINDIR", r"C:\Windows"))
+    candidates = [
+        windir / "Fonts" / "arial.ttf",
+        windir / "Fonts" / "segoeui.ttf",
+        windir / "Fonts" / "calibri.ttf",
+    ]
+    for candidate in candidates:
+        if candidate.exists():
+            return _drawtext_safe_path(candidate)
+    return None
+
+
 def _build_vlc_ffmpeg_command(ffmpeg_bin: str, subtitle_path: Path, stream_url: str) -> list[str]:
     drawtext_path = _drawtext_safe_path(subtitle_path)
+    fontfile = _resolve_drawtext_fontfile()
+    fontfile_part = f"fontfile='{fontfile}':" if fontfile else ""
     vf_expr = (
         "drawtext="
         f"textfile='{drawtext_path}':"
         "reload=1:"
+        f"{fontfile_part}"
         "fontcolor=white:"
         "fontsize=34:"
         "box=1:"
@@ -211,6 +228,24 @@ def _stop_vlc_ffmpeg_process() -> None:
     VLC_STREAM_STATE["process"] = None
 
 
+def _write_vlc_chunk(chunk: bytes) -> None:
+    process = VLC_STREAM_STATE.get("process")
+    if not isinstance(process, subprocess.Popen) or process.stdin is None:
+        raise RuntimeError("relay process unavailable")
+    if process.poll() is not None:
+        raise RuntimeError("relay process exited")
+
+    lock_obj = VLC_STREAM_STATE.get("lock")
+    if hasattr(lock_obj, "__enter__"):
+        with lock_obj:  # type: ignore[call-arg]
+            process.stdin.write(chunk)
+            process.stdin.flush()
+        return
+
+    process.stdin.write(chunk)
+    process.stdin.flush()
+
+
 def line_to_progress(line: str, current: int) -> int:
     progress = current
     if "[1/2]" in line:
@@ -277,6 +312,28 @@ def update_vlc_subtitle(payload: dict) -> JSONResponse:
     text = str(payload.get("text", "")).strip()
     VLC_RUNTIME_DIR.mkdir(parents=True, exist_ok=True)
     VLC_SUBTITLE_FILE.write_text(text or " ", encoding="utf-8")
+    return JSONResponse({"ok": True})
+
+
+@app.post("/api/vlc-stream/chunk")
+async def upload_vlc_chunk(request: Request) -> JSONResponse:
+    try:
+        process = _start_vlc_ffmpeg_process()
+    except Exception as exc:  # noqa: BLE001
+        return JSONResponse(status_code=500, content={"error": f"Could not start VLC relay: {exc}"})
+
+    if process is None or process.stdin is None:
+        return JSONResponse(status_code=500, content={"error": "relay process unavailable"})
+
+    chunk = await request.body()
+    if not chunk:
+        return JSONResponse(status_code=400, content={"error": "Empty relay chunk."})
+
+    try:
+        await asyncio.to_thread(_write_vlc_chunk, chunk)
+    except Exception as exc:  # noqa: BLE001
+        return JSONResponse(status_code=500, content={"error": f"Could not write relay chunk: {exc}"})
+
     return JSONResponse({"ok": True})
 
 

@@ -11,9 +11,9 @@ Setup (one-time):
   2. In Google Cloud Console, enable the "Blogger API v3" and create an
      OAuth 2.0 Client ID (Desktop app). Download the JSON as
      config/blogger-client-secret.json (gitignored).
-  3. Find your numeric Blog ID (Blogger dashboard > Settings, or the URL
-     when editing a post) and put it in config/blogger-config.properties:
-         blog_id=1234567890123456789
+  3. Blog ID defaults to 3857376615755631581
+     (https://www.blogger.com/blog/posts/3857376615755631581).
+     Override with --blog-id or config/blogger-config.properties.
   4. Run this script once; a browser window will open for you to grant
      access. The resulting token is cached at config/blogger-token.json.
 
@@ -42,6 +42,8 @@ BLOGGER_POSTS_ROOT = REPO_ROOT / "blogger-posts"
 DEFAULT_CONFIG_PATH = REPO_ROOT / "config" / "blogger-config.properties"
 DEFAULT_CLIENT_SECRET_PATH = REPO_ROOT / "config" / "blogger-client-secret.json"
 DEFAULT_TOKEN_PATH = REPO_ROOT / "config" / "blogger-token.json"
+# https://www.blogger.com/blog/posts/3857376615755631581
+DEFAULT_BLOG_ID = "3857376615755631581"
 
 SCOPES = ["https://www.googleapis.com/auth/blogger"]
 
@@ -232,7 +234,7 @@ def main(argv: list[str] | None = None) -> int:
     folder = resolve_folder(args.folder, args.author, args.date)
 
     cfg = load_properties(Path(args.config))
-    blog_id = args.blog_id or cfg.get("blog_id", "").strip()
+    blog_id = args.blog_id or cfg.get("blog_id", "").strip() or DEFAULT_BLOG_ID
     if not blog_id and not args.dry_run:
         raise SystemExit(
             f"No blog_id set. Pass --blog-id or add blog_id=... to {args.config}"

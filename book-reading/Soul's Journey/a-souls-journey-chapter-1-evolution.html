@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Soul’s Journey — Chapter 1: Evolution</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: #2a241f;
+      background:
+        radial-gradient(circle at top left, #f7e7cf 0, #f7e7cf 18%, transparent 19%),
+        linear-gradient(135deg, #f6efe6 0%, #efe2d1 45%, #e2d2bb 100%);
+      line-height: 1.5;
+    }
+
+    .post-card {
+      box-sizing: border-box;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 24px 36px;
+      border-radius: 20px;
+      background: rgba(255, 252, 247, 0.9);
+      box-shadow: 0 16px 40px rgba(85, 58, 31, 0.14);
+      border: 1px solid rgba(126, 92, 53, 0.15);
+    }
+
+    .author-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .author-row img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 3px solid #ba7a3a;
+      flex-shrink: 0;
+      background: #e8d9c4;
+    }
+
+    .author-info strong {
+      display: block;
+      font-size: 15px;
+      color: #2a241f;
+    }
+
+    .author-info span {
+      display: block;
+      font-size: 12px;
+      color: #8a6a4a;
+      margin-top: 2px;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(186, 122, 58, 0.25);
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #8a5a2b;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      line-height: 1.35;
+      color: #2a241f;
+      font-weight: normal;
+    }
+
+    .intro {
+      margin: 0 0 12px;
+      max-width: 42rem;
+      font-size: 14px;
+      color: #56483a;
+    }
+
+    .teaching-img {
+      text-align: center;
+      margin: 16px 0 8px;
+    }
+
+    .teaching-img img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(92, 69, 42, 0.1);
+    }
+
+    .img-caption {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: #8a6a4a;
+      font-style: italic;
+    }
+
+    .section-title {
+      margin: 22px 0 10px;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8a5a2b;
+      font-weight: bold;
+    }
+
+    .quotes {
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .quote-card {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.8);
+      border-left: 4px solid #ba7a3a;
+      box-shadow: 0 8px 20px rgba(92, 69, 42, 0.08);
+    }
+
+    .quote-card p {
+      margin: 0 0 8px;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .quote-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .short-quote {
+      text-align: center;
+      font-size: 16px;
+      font-style: italic;
+      color: #6e4a25;
+    }
+
+    .remember-item {
+      margin: 0 0 10px;
+      padding-left: 4px;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .remember-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .remember-num {
+      color: #8a5a2b;
+      font-weight: bold;
+      margin-right: 4px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin: 4px 0;
+    }
+
+    th, td {
+      border: 1px solid rgba(186, 122, 58, 0.25);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: rgba(186, 122, 58, 0.12);
+      color: #6e4a25;
+    }
+
+    .practice-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .practice-list li {
+      margin-bottom: 8px;
+    }
+
+    .closing {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #2f241c;
+      color: #f7efe3;
+    }
+
+    .closing p {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .closing p:last-child {
+      margin-bottom: 0;
+    }
+
+    .final-line {
+      margin-top: 10px !important;
+      font-size: 14px !important;
+      text-align: center;
+      color: #e8c9a0;
+      font-style: italic;
+    }
+
+    @media (max-width: 480px) {
+      .post-card {
+        padding: 20px 16px 28px;
+      }
+
+      .author-row img {
+        width: 56px;
+        height: 56px;
+      }
+
+      h1 {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <article class="post-card">
+
+    <div class="author-row">
+      <img
+        src="YOUR_ACHARYA_OR_BOOK_IMAGE_URL"
+        alt="Acharya">
+      <div class="author-info">
+        <strong>Acharya</strong>
+        <span>A Soul’s Journey · Peter Richelieu</span>
+      </div>
+    </div>
+
+    <p class="eyebrow">Chapter 1 · Revision &amp; Deeper Knowing</p>
+    <h1>Evolution of Life</h1>
+
+    <p class="intro">
+      Acharya does not come to convert. He offers fundamental facts of life so the listener can build a philosophy of his own — and in time prove them within his own consciousness.
+    </p>
+
+    <div class="quote-card short-quote" style="margin-top:12px;">
+      <p>“Believe not that which any man saith, not even I… unless it appeals to your common sense. And even then do not believe it, but treat it as a reasonable hypothesis until such time as you can prove it for yourself.”</p>
+      <p style="font-size:13px; margin-top:8px;">— Lord Buddha (quoted by Acharya)</p>
+    </div>
+
+    <!-- IMAGE 1 -->
+    <p class="section-title">1. Life rises through the kingdoms</p>
+    <div class="teaching-img">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHJmhg3LOPZcImJ_uzyr9zTnRPKg7KB200YDlVgcoozfsphDRIVJ0vRum1fmUH6r-W7nh920-QySZQaTTFdEZITIO2-ZTLGA4K5e2O1x4psUB_1ytS_xz_QfVNrb2H71UzIGIl4h7triUnMOtYko6j1BWTidgcV9V5eQ464XVwp1CncBw4Br3m6C4PAPq0/s1168/kingdoms.jpg" alt="Life rises through the kingdoms">
+      <p class="img-caption">Mineral → Vegetable → Animal → Human → Superhuman · Goal = Experience</p>
+    </div>
+    <div class="quotes">
+      <div class="quote-card">
+        <table>
+          <tr>
+            <th>Kingdom</th>
+            <th>Expression of life</th>
+            <th>Key note</th>
+          </tr>
+          <tr>
+            <td>Mineral</td>
+            <td>Present even in rock; when life-force withdraws, decay begins</td>
+            <td>No individuality</td>
+          </tr>
+          <tr>
+            <td>Vegetable</td>
+            <td>Clearer growth; plant withers when cut from its source</td>
+            <td>Still no true individuality</td>
+          </tr>
+          <tr>
+            <td>Animal</td>
+            <td>Group consciousness shared by the species</td>
+            <td>Group soul — directed from without</td>
+          </tr>
+          <tr>
+            <td>Human</td>
+            <td>Indwelling Spirit (ego) in each body</td>
+            <td>Individual ego — free will begins</td>
+          </tr>
+          <tr>
+            <td>Superhuman</td>
+            <td>Perfected human; evolution does not stop</td>
+            <td>Rising toward the Source</td>
+          </tr>
+        </table>
+        <p style="margin-top:12px;">Life is progressive. Its goal is <strong>experience</strong> — harvested stage by stage from the lowest form to the “man made perfect.”</p>
+        <p>We cannot fully describe the Source of life, yet we can contact it. The difference between a living body and a dead one is unmistakable. Science can make many synthetic things — not synthetic life.</p>
+      </div>
+    </div>
+
+    <!-- IMAGE 2 -->
+    <p class="section-title">2. Group soul → Individual ego</p>
+    <div class="teaching-img">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuKYDwpTST9kaQNEJVhRVFOYYmaV8E3rEpFRVVKsXUv1q-DmzT0rJfiFektfTzRKrb773n3q9rArag5Cu_leNyeF0dvVAP2uqwpwHvPn2GmIKL34TZ80eihX7hFZLVsEgaCt_BZWMhSIK7RvELQ749kMyJi_KZh46WcWWfu8bN-lRMJTL-buS9lgpXj5kz/s320/group_soul.jpg" alt="Group Soul to Individual Ego">
+      <p class="img-caption">Fear of man retards · Love and kindness open the way</p>
+    </div>
+    <div class="quotes">
+      <div class="quote-card">
+        <p>In the animal kingdom there is not yet a separate “I.” Life functions as a <strong>group soul</strong> shared by many members of the same species.</p>
+        <p>Experience gained by many units colours the whole group soul. When the life-force later enters the human kingdom, an <strong>individual indwelling Spirit (ego)</strong> takes charge of each body.</p>
+        <p>Same Divine life-force; different degree of individualisation and self-direction.</p>
+      </div>
+    </div>
+
+    <!-- IMAGE 3 -->
+    <p class="section-title">3. How we treat animals is evolutionary</p>
+    <div class="teaching-img">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1YYBTt_lTtc2J9H6iAt6ejLYME3KZcR1e9dbQYxKacbhh_0ycyd-WlN8r2OyfbN56Vr8yxRHcWODKlQxQhR1TZQb1766Q07ne0iLPYjGOlu4WV_g70nsHIfDlr7OBcj17PcIdzL5kQpBCYX0Kd0Mju1PX64y6p1hVxRa5B5Zdhe2SK2wnvmqjZ07AYMS-/s320/fear_love.jpg" alt="Fear retards · Love opens the way">
+      <p class="img-caption">Perfect love casts out fear</p>
+    </div>
+    <div class="quotes">
+      <div class="quote-card">
+        <p>To the animal, man is a “super-animal.” When man kills only for food or self-protection he follows nature’s rough law. When he tortures for fashion, sport, or indifference he multiplies <strong>fear</strong>.</p>
+        <p>Fear of the human race is the great retarding force in the animal kingdom. It slows the group soul’s progress — sometimes for a very long time.</p>
+        <p>Kindness, steady care, and the removal of terror allow love to replace fear. Only then can the group soul move toward <strong>individualisation</strong> as a human ego.</p>
+        <p><strong>Two main pathways into human life:</strong><br>
+        • <strong>Heart</strong> (dog, horse) — devotion and/or sacrifice<br>
+        • <strong>Head</strong> (cat, some trained animals) — first glimmer of understanding and reason</p>
+      </div>
+    </div>
+
+    <p class="section-title">Remember points — for revision</p>
+    <div class="quotes">
+      <div class="quote-card">
+        <p class="remember-item"><span class="remember-num">1.</span> Do not accept on authority. Hold as hypothesis until it appeals to common sense and you can prove it within your own consciousness.</p>
+        <p class="remember-item"><span class="remember-num">2.</span> Life is a fact we meet, even if we cannot fully explain its Source.</p>
+        <p class="remember-item"><span class="remember-num">3.</span> Life is one current. Kingdoms differ only in expression and degree of individuality.</p>
+        <p class="remember-item"><span class="remember-num">4.</span> The goal of evolution is experience — not power, comfort, or status.</p>
+        <p class="remember-item"><span class="remember-num">5.</span> Animals function under a group soul; humans under an individual ego.</p>
+        <p class="remember-item"><span class="remember-num">6.</span> Fear of man is the great brake on animal progress.</p>
+        <p class="remember-item"><span class="remember-num">7.</span> Human kindness is not merely sentimental — it is an evolutionary factor that opens the way to individualisation.</p>
+        <p class="remember-item"><span class="remember-num">8.</span> Heart path (devotion/sacrifice) and head path (understanding) are both valid doorways from animal to human.</p>
+        <p class="remember-item"><span class="remember-num">9.</span> Evolution does not stop at the ordinary human. Beyond lies the superhuman — the continued rise toward the Source.</p>
+        <p class="remember-item"><span class="remember-num">10.</span> Nothing is wasted. Every stage, every short life, every small experience colours the stream.</p>
+        <p class="remember-item"><span class="remember-num">11.</span> Individualisation is the beginning of the human journey, not its completion.</p>
+        <p class="remember-item"><span class="remember-num">12.</span> How I treat the living beings around me is part of the curriculum I am writing for the next stages of life.</p>
+      </div>
+    </div>
+
+    <p class="section-title">Short practices for deeper knowing</p>
+    <div class="quotes">
+      <div class="quote-card">
+        <ul class="practice-list">
+          <li>Once a day, notice one living thing (plant, insect, bird, animal, person) and silently acknowledge: “Same life, different expression.”</li>
+          <li>Before any action that affects an animal, pause: “Am I adding fear or trust?”</li>
+          <li>At the end of a difficult day, ask only: “What experience was harvested today?” — without forcing a positive answer.</li>
+          <li>When you meet the teaching again, ask: “Which part still feels only interesting, and which part am I ready to test in how I live?”</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="closing">
+      <p>Life is a single progressive force that rises through the kingdoms by harvesting experience.</p>
+      <p>Man’s attitude toward animals either strengthens fear or opens the way for love — and for the next step of evolution.</p>
+      <p class="final-line">— Acharya · A Soul’s Journey · Chapter 1</p>
+    </section>
+
+  </article>
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+======================================================================
+YOUTUBE PLAYLIST TRANSCRIPT EXTRACTION LOG
+======================================================================
+Playlist ID : PLUMoVsziQAi4
+URL         : https://www.youtube.com/playlist?list=PLUMoVsziQAi4
+Finished at : 2026-09-20 02:35:31 UTC
+Output dir  : C:\Users\dhana\GitHub\pssm-spiritual-text-work\scripts\playlist_transcripts_PLUMoVsziQAi4
+
+SUMMARY
+----------------------------------------
+  Total videos          : 8
+  Transcripts saved     : 8
+  Already had transcript: 0
+  Captions disabled     : 0
+  No transcript         : 0
+  Audio fallback saved  : 0
+  Audio already existed : 0
+  Audio fallback failed : 0
+  Unavailable           : 0
+  Blocked               : 0
+  Other errors          : 0
+
+TRANSCRIPTS SAVED
+----------------------------------------
+  [001] x1AB2DGTTiI  Does one word—"you’re useless"—haunt you for a lifetime? Svadhyaya Yoga | Bharathi@PMCDigitalChannel
+         transcript → playlist_transcripts_PLUMoVsziQAi4\001_x1AB2DGTTiI_Does one word—_you’re useless_—haunt you for a lifetime_ Svadhyaya Yoga _ Bharat.txt
+  [002] NrwWIcXFKbM  Live: Day 04: Swadhyaya Yoga | Bhavana Shakti - The Power of Emotion | Bharathi | @PMCDigitalChannel
+         transcript → playlist_transcripts_PLUMoVsziQAi4\002_NrwWIcXFKbM_Live_ Day 04_ Swadhyaya Yoga _ Bhavana Shakti - The Power of Emotion _ Bharathi.txt
+  [003] 82no0-Oke-c  మనసే మూషికం..దాన్ని జయించినవాడే గణపతి | స్వాధ్యాయయోగం | భావనాశక్తి - The Power of Emotion | Bharathi
+         transcript → playlist_transcripts_PLUMoVsziQAi4\003_82no0-Oke-c_మనసే మూషికం..దాన్ని జయించినవాడే గణపతి _ స్వాధ్యాయయోగం _ భావనాశక్తి - The Power o.txt
+  [004] WJ1btcmJknI  Live: Day 03: Svadhyaya Yoga | The Power of Emotion | Bharathi | @PMCDigitalChannel
+         transcript → playlist_transcripts_PLUMoVsziQAi4\004_WJ1btcmJknI_Live_ Day 03_ Svadhyaya Yoga _ The Power of Emotion _ Bharathi _ @PMCDigitalChan.txt
+  [005] lVAJzoSeQ1s  If there is a reason… is it love? The one who loves you… is you! | Day 02: Swadhyay Yoga | Bharathi
+         transcript → playlist_transcripts_PLUMoVsziQAi4\005_lVAJzoSeQ1s_If there is a reason… is it love_ The one who loves you… is you! _ Day 02_ Swadh.txt
+  [006] ZFmha2cnzZk  Live: Day 02: Swadhyaya Yoga | Bhavana Shakti - The Power of Emotion | Bharathi | @PMCDigitalChannel
+         transcript → playlist_transcripts_PLUMoVsziQAi4\006_ZFmha2cnzZk_Live_ Day 02_ Swadhyaya Yoga _ Bhavana Shakti - The Power of Emotion _ Bharathi.txt
+  [007] he7THxnp654  Your Thoughts Create Your Life! As You Think, So You Become! | Swadhyaya Yogam | @PMCDigitalChannel
+         transcript → playlist_transcripts_PLUMoVsziQAi4\007_he7THxnp654_Your Thoughts Create Your Life! As You Think, So You Become! _ Swadhyaya Yogam.txt
+  [008] 1TAz2nEKJ_g  Live: Day 01: Svadhyaya Yoga | The Power of Emotion | Bharathi | @PMCDigitalChannel
+         transcript → playlist_transcripts_PLUMoVsziQAi4\008_1TAz2nEKJ_g_Live_ Day 01_ Svadhyaya Yoga _ The Power of Emotion _ Bharathi _ @PMCDigitalChan.txt
+

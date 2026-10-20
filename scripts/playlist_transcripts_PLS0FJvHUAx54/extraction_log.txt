@@ -1,0 +1,43 @@
+======================================================================
+YOUTUBE PLAYLIST TRANSCRIPT EXTRACTION LOG
+======================================================================
+Playlist ID : PLS0FJvHUAx54
+URL         : https://www.youtube.com/playlist?list=PLS0FJvHUAx54
+Finished at : 2026-09-20 02:44:11 UTC
+Output dir  : C:\Users\dhana\GitHub\pssm-spiritual-text-work\scripts\playlist_transcripts_PLS0FJvHUAx54
+
+SUMMARY
+----------------------------------------
+  Total videos          : 9
+  Transcripts saved     : 9
+  Already had transcript: 0
+  Captions disabled     : 0
+  No transcript         : 0
+  Audio fallback saved  : 0
+  Audio already existed : 0
+  Audio fallback failed : 0
+  Unavailable           : 0
+  Blocked               : 0
+  Other errors          : 0
+
+TRANSCRIPTS SAVED
+----------------------------------------
+  [001] f1sW2sFPZeQ  The Real Secret of What Happens After Death… This is What God Said! | Kalyani Sri | Swadhyayayoga...
+         transcript → playlist_transcripts_PLS0FJvHUAx54\001_f1sW2sFPZeQ_The Real Secret of What Happens After Death… This is What God Said! _ Kalyani Sr.txt
+  [002] b1cA7Lr_hsg  Live: Swadhyaya Yogam | Kalyani Sri #swadhyayayogam #conversationwithgod Ep5 @PMCDigitalChannel
+         transcript → playlist_transcripts_PLS0FJvHUAx54\002_b1cA7Lr_hsg_Live_ Swadhyaya Yogam _ Kalyani Sri #swadhyayayogam #conversationwithgod Ep5 @PM.txt
+  [003] kiEnM-E64js  Why That Person Came Into Your Life..? This Is The Real Reason..! | Kalyani Sri | Swadhyayayogam ...
+         transcript → playlist_transcripts_PLS0FJvHUAx54\003_kiEnM-E64js_Why That Person Came Into Your Life.._ This Is The Real Reason..! _ Kalyani Sri.txt
+  [004] Ap9FI0ovH94  To Get Closer to God… These 10 Traits Are Essential..! | Kalyani Sri | #swadhyayayogam | EP 3
+         transcript → playlist_transcripts_PLS0FJvHUAx54\004_Ap9FI0ovH94_To Get Closer to God… These 10 Traits Are Essential..! _ Kalyani Sri _ #swadhyay.txt
+  [005] YOvadXrIZpU  Your Thoughts Create Your Life..! This is the Great Truth Told by God..! | Kalyani Sri | EP 2
+         transcript → playlist_transcripts_PLS0FJvHUAx54\005_YOvadXrIZpU_Your Thoughts Create Your Life..! This is the Great Truth Told by God..! _ Kalya.txt
+  [006] ZJr4b2zEDr8  Live: Swadhyaya Yogam | Kalyani Sri #swadhyayayogam #conversationwithgod Ep3 @PMCDigitalChannel
+         transcript → playlist_transcripts_PLS0FJvHUAx54\006_ZJr4b2zEDr8_Live_ Swadhyaya Yogam _ Kalyani Sri #swadhyayayogam #conversationwithgod Ep3 @PM.txt
+  [007] JmyR_jSTvKg  Live: Swadhyaya Yogam | Kalyani Sri Garu #swadhyayayogam #conversationwithgod Ep2 @PMCDigitalChannel
+         transcript → playlist_transcripts_PLS0FJvHUAx54\007_JmyR_jSTvKg_Live_ Swadhyaya Yogam _ Kalyani Sri Garu #swadhyayayogam #conversationwithgod Ep.txt
+  [008] 1wcFuwUcnkc  One book can change our life..! | Kalyani Sri | #swadhyayayogam #conversationwithgod
+         transcript → playlist_transcripts_PLS0FJvHUAx54\008_1wcFuwUcnkc_One book can change our life..! _ Kalyani Sri _ #swadhyayayogam #conversationwit.txt
+  [009] 2OO3Oq3VPmo  Live: Swadhyaya Yoga | Kalyani Sri Garu #swadhyayayogam #conversationswithgod @PMCDigitalChannel
+         transcript → playlist_transcripts_PLS0FJvHUAx54\009_2OO3Oq3VPmo_Live_ Swadhyaya Yoga _ Kalyani Sri Garu #swadhyayayogam #conversationswithgod @P.txt
+

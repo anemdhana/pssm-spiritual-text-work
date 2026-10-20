@@ -1,0 +1,68 @@
+======================================================================
+YOUTUBE PLAYLIST TRANSCRIPT EXTRACTION LOG
+======================================================================
+Playlist ID : PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP
+URL         : https://www.youtube.com/playlist?list=PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP
+Finished at : 2026-09-23 07:56:46 UTC
+Output dir  : C:\Users\dhana\GitHub\pssm-spiritual-text-work\scripts\playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP
+
+SUMMARY
+----------------------------------------
+  Total videos          : 20
+  Transcripts saved     : 18
+  Already had transcript: 0
+  Captions disabled     : 2
+  No transcript         : 0
+  Audio fallback saved  : 0
+  Audio already existed : 0
+  Audio fallback failed : 0
+  Unavailable           : 0
+  Blocked               : 0
+  Other errors          : 0
+
+TRANSCRIPTS SAVED
+----------------------------------------
+  [001] h3OlaR7ffgk  Meditation | Day 1 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\001_h3OlaR7ffgk_Meditation _ Day 1 _ Morn _ Awakening The Mystic Within.txt
+  [002] SNhfdms9PRE  Visualisation | Day 2 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\002_SNhfdms9PRE_Visualisation _ Day 2 _ Morn _ Awakening The Mystic Within.txt
+  [003] zr5dCuNyJBM  Spreading Energy | Day 3 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\003_zr5dCuNyJBM_Spreading Energy _ Day 3 _ Morn _ Awakening The Mystic Within.txt
+  [004] lzWwfr3_nUo  Spreading Love | Day 4 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\004_lzWwfr3_nUo_Spreading Love _ Day 4 _ Morn _ Awakening The Mystic Within.txt
+  [005] O4wctnFbuBE  Creating Reality | Day 5 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\005_O4wctnFbuBE_Creating Reality _ Day 5 _ Morn _ Awakening The Mystic Within.txt
+  [006] _p0YaQtSNFE  Observing Our Words | Day 6 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\006__p0YaQtSNFE_Observing Our Words _ Day 6 _ Morn _ Awakening The Mystic Within.txt
+  [007] Up4eugiDjlI  Observing Our Thoughts | Day 7 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\007_Up4eugiDjlI_Observing Our Thoughts _ Day 7 _ Morn _ Awakening The Mystic Within.txt
+  [008] JQSZyH7eZrE  Earth Element Grounding | Day 8 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\008_JQSZyH7eZrE_Earth Element Grounding _ Day 8 _ Morn _ Awakening The Mystic Within.txt
+  [009] V0l78sMJmEg  Yoga Asanas & Nadis | Day 9 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\009_V0l78sMJmEg_Yoga Asanas & Nadis _ Day 9 _ Morn _ Awakening The Mystic Within.txt
+  [010] UEy_I4ZDr0I  Kapalbhati | Day 10 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\010_UEy_I4ZDr0I_Kapalbhati _ Day 10 _ Morn _ Awakening The Mystic Within.txt
+  [012] S7Hwy5DpPYk  Inversion Posture | Day 12 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\012_S7Hwy5DpPYk_Inversion Posture _ Day 12 _ Morn _ Awakening The Mystic Within.txt
+  [013] 6W9sveOvax4  Pranayama | Day 13 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\013_6W9sveOvax4_Pranayama _ Day 13 _ Morn _ Awakening The Mystic Within.txt
+  [014] kZ2yFNCPjzQ  Observing Our Emotions | Day 14 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\014_kZ2yFNCPjzQ_Observing Our Emotions _ Day 14 _ Morn _ Awakening The Mystic Within.txt
+  [015] HKy3UzUOk0M  Ahimsa | The 1st Yama | Day 15 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\015_HKy3UzUOk0M_Ahimsa _ The 1st Yama _ Day 15 _ Morn _ Awakening The Mystic Within.txt
+  [017] hHnuvQQ9rAg  Asteya | The 3rd Yama | Day 17 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\017_hHnuvQQ9rAg_Asteya _ The 3rd Yama _ Day 17 _ Morn _ Awakening The Mystic Within.txt
+  [018] od1vsRZYxPk  Brahmacharya | The 4th Yama | Day 18 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\018_od1vsRZYxPk_Brahmacharya _ The 4th Yama _ Day 18 _ Morn _ Awakening The Mystic Within.txt
+  [019] NGFyPcr-C5o  Aparigraha | The 5th Yama | Day 19 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\019_NGFyPcr-C5o_Aparigraha _ The 5th Yama _ Day 19 _ Morn _ Awakening The Mystic Within.txt
+  [020] UsdIw2gCQ4Y  Saucha | The 1st Niyama | Day 20 | Morn | Awakening The Mystic Within
+         transcript → playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\020_UsdIw2gCQ4Y_Saucha _ The 1st Niyama _ Day 20 _ Morn _ Awakening The Mystic Within.txt
+
+CAPTIONS DISABLED
+----------------------------------------
+  [011] 3KMjYSThyZ8  Jal Neti | Day 11 | Morn | Awakening The Mystic Within
+         Captions are disabled for this video
+  [016] eBFkMJfXvIM  Satya | The 2nd Yama | Day 16 | Morn | Awakening The Mystic Within
+         Captions are disabled for this video
+

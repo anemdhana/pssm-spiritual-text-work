@@ -1,0 +1,240 @@
+{
+  "playlist_id": "PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP",
+  "finished_at": "2026-09-23T07:56:46.768714+00:00",
+  "output_dir": "C:\\Users\\dhana\\GitHub\\pssm-spiritual-text-work\\scripts\\playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP",
+  "totals": {
+    "total": 20,
+    "saved": 18,
+    "skipped": 0,
+    "disabled": 2,
+    "missing": 0,
+    "audio_saved": 0,
+    "audio_skipped": 0,
+    "audio_failed": 0,
+    "unavailable": 0,
+    "blocked": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "index": 1,
+      "video_id": "h3OlaR7ffgk",
+      "title": "Meditation | Day 1 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\001_h3OlaR7ffgk_Meditation _ Day 1 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 541,
+      "audio_file": null
+    },
+    {
+      "index": 2,
+      "video_id": "SNhfdms9PRE",
+      "title": "Visualisation | Day 2 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\002_SNhfdms9PRE_Visualisation _ Day 2 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 583,
+      "audio_file": null
+    },
+    {
+      "index": 3,
+      "video_id": "zr5dCuNyJBM",
+      "title": "Spreading Energy | Day 3 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\003_zr5dCuNyJBM_Spreading Energy _ Day 3 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 609,
+      "audio_file": null
+    },
+    {
+      "index": 4,
+      "video_id": "lzWwfr3_nUo",
+      "title": "Spreading Love | Day 4 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\004_lzWwfr3_nUo_Spreading Love _ Day 4 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 653,
+      "audio_file": null
+    },
+    {
+      "index": 5,
+      "video_id": "O4wctnFbuBE",
+      "title": "Creating Reality | Day 5 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\005_O4wctnFbuBE_Creating Reality _ Day 5 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 602,
+      "audio_file": null
+    },
+    {
+      "index": 6,
+      "video_id": "_p0YaQtSNFE",
+      "title": "Observing Our Words | Day 6 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\006__p0YaQtSNFE_Observing Our Words _ Day 6 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "en",
+      "segment_count": 430,
+      "audio_file": null
+    },
+    {
+      "index": 7,
+      "video_id": "Up4eugiDjlI",
+      "title": "Observing Our Thoughts | Day 7 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\007_Up4eugiDjlI_Observing Our Thoughts _ Day 7 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 553,
+      "audio_file": null
+    },
+    {
+      "index": 8,
+      "video_id": "JQSZyH7eZrE",
+      "title": "Earth Element Grounding | Day 8 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\008_JQSZyH7eZrE_Earth Element Grounding _ Day 8 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "en",
+      "segment_count": 498,
+      "audio_file": null
+    },
+    {
+      "index": 9,
+      "video_id": "V0l78sMJmEg",
+      "title": "Yoga Asanas & Nadis | Day 9 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\009_V0l78sMJmEg_Yoga Asanas & Nadis _ Day 9 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 604,
+      "audio_file": null
+    },
+    {
+      "index": 10,
+      "video_id": "UEy_I4ZDr0I",
+      "title": "Kapalbhati | Day 10 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\010_UEy_I4ZDr0I_Kapalbhati _ Day 10 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 530,
+      "audio_file": null
+    },
+    {
+      "index": 11,
+      "video_id": "3KMjYSThyZ8",
+      "title": "Jal Neti | Day 11 | Morn | Awakening The Mystic Within",
+      "status": "disabled",
+      "message": "Captions are disabled for this video",
+      "output_file": null,
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 12,
+      "video_id": "S7Hwy5DpPYk",
+      "title": "Inversion Posture | Day 12 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\012_S7Hwy5DpPYk_Inversion Posture _ Day 12 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "en",
+      "segment_count": 449,
+      "audio_file": null
+    },
+    {
+      "index": 13,
+      "video_id": "6W9sveOvax4",
+      "title": "Pranayama | Day 13 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\013_6W9sveOvax4_Pranayama _ Day 13 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 535,
+      "audio_file": null
+    },
+    {
+      "index": 14,
+      "video_id": "kZ2yFNCPjzQ",
+      "title": "Observing Our Emotions | Day 14 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\014_kZ2yFNCPjzQ_Observing Our Emotions _ Day 14 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 547,
+      "audio_file": null
+    },
+    {
+      "index": 15,
+      "video_id": "HKy3UzUOk0M",
+      "title": "Ahimsa | The 1st Yama | Day 15 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\015_HKy3UzUOk0M_Ahimsa _ The 1st Yama _ Day 15 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 543,
+      "audio_file": null
+    },
+    {
+      "index": 16,
+      "video_id": "eBFkMJfXvIM",
+      "title": "Satya | The 2nd Yama | Day 16 | Morn | Awakening The Mystic Within",
+      "status": "disabled",
+      "message": "Captions are disabled for this video",
+      "output_file": null,
+      "language": null,
+      "segment_count": null,
+      "audio_file": null
+    },
+    {
+      "index": 17,
+      "video_id": "hHnuvQQ9rAg",
+      "title": "Asteya | The 3rd Yama | Day 17 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\017_hHnuvQQ9rAg_Asteya _ The 3rd Yama _ Day 17 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 574,
+      "audio_file": null
+    },
+    {
+      "index": 18,
+      "video_id": "od1vsRZYxPk",
+      "title": "Brahmacharya | The 4th Yama | Day 18 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\018_od1vsRZYxPk_Brahmacharya _ The 4th Yama _ Day 18 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "en",
+      "segment_count": 443,
+      "audio_file": null
+    },
+    {
+      "index": 19,
+      "video_id": "NGFyPcr-C5o",
+      "title": "Aparigraha | The 5th Yama | Day 19 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\019_NGFyPcr-C5o_Aparigraha _ The 5th Yama _ Day 19 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 584,
+      "audio_file": null
+    },
+    {
+      "index": 20,
+      "video_id": "UsdIw2gCQ4Y",
+      "title": "Saucha | The 1st Niyama | Day 20 | Morn | Awakening The Mystic Within",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLBQOQKU3_-YfLx236MgxfpAZvJ3LqcpHP\\020_UsdIw2gCQ4Y_Saucha _ The 1st Niyama _ Day 20 _ Morn _ Awakening The Mystic Within.txt",
+      "language": "hi",
+      "segment_count": 588,
+      "audio_file": null
+    }
+  ]
+}

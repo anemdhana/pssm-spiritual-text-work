@@ -1,0 +1,146 @@
+======================================================================
+YOUTUBE PLAYLIST TRANSCRIPT EXTRACTION LOG
+======================================================================
+Playlist ID : PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u
+URL         : https://www.youtube.com/playlist?list=PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u
+Finished at : 2026-09-14 16:03:22 UTC
+Output dir  : C:\Users\dhana\GitHub\pssm-spiritual-text-work\scripts\playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u
+
+SUMMARY
+----------------------------------------
+  Total videos          : 52
+  Transcripts saved     : 24
+  Already had transcript: 0
+  Captions disabled     : 6
+  No transcript         : 14
+  Audio fallback saved  : 0
+  Audio already existed : 0
+  Audio fallback failed : 0
+  Unavailable           : 0
+  Blocked               : 6
+  Other errors          : 2
+
+TRANSCRIPTS SAVED
+----------------------------------------
+  [001] pbq1t0I1Pmk  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 50
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\001_pbq1t0I1Pmk_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 50.txt
+  [002] rUr7zJt38Ns  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 49
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\002_rUr7zJt38Ns_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 49.txt
+  [003] rM45ue4n-tg  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 48
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\003_rM45ue4n-tg_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 48.txt
+  [004] pqi0lcnwZzQ  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 47
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\004_pqi0lcnwZzQ_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 47.txt
+  [005] Ak-xWV-u82E  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 46
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\005_Ak-xWV-u82E_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 46.txt
+  [006] YGxMuWGUmVU  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 45
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\006_YGxMuWGUmVU_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 45.txt
+  [007] omruL7vn1uQ  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 44
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\007_omruL7vn1uQ_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 44.txt
+  [008] TsAu5JD6aEo  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 43
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\008_TsAu5JD6aEo_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 43.txt
+  [009] hr22UvRr9YU  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 42
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\009_hr22UvRr9YU_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 42.txt
+  [011] snEu8HsY9rY  Special Full Moon & Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 40
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\011_snEu8HsY9rY_Special Full Moon & Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Con.txt
+  [013] MEMb__0Y27M  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 38
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\013_MEMb__0Y27M_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 38.txt
+  [014] bWjEMNdWzHo  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 37
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\014_bWjEMNdWzHo_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 37.txt
+  [015] 1vWC4VHpx0c  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 36
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\015_1vWC4VHpx0c_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 36.txt
+  [016] 89X24Np5cMw  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 36
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\016_89X24Np5cMw_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 36.txt
+  [017] xdEq6Ds9iNw  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 35
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\017_xdEq6Ds9iNw_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 35.txt
+  [018] -Qm8OPgDMjY  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 34
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\018_-Qm8OPgDMjY_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 34.txt
+  [019] 3oOAw2QgKPU  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 33 (Part 2)
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\019_3oOAw2QgKPU_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 33 (.txt
+  [020] yEd8p113mRI  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 33 (Part 1)
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\020_yEd8p113mRI_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 33 (.txt
+  [021] siCmUXew6cM  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 32
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\021_siCmUXew6cM_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 32.txt
+  [022] vazTfCntClA  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 31
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\022_vazTfCntClA_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 31.txt
+  [025] QWJ0jN5rxNo  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 28
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\025_QWJ0jN5rxNo_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 28.txt
+  [026] OIYYIXWymL0  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 27
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\026_OIYYIXWymL0_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 27.txt
+  [027] T70JUSmS-7E  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 26
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\027_T70JUSmS-7E_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 26.txt
+  [028] 2A8CzEvwEpo  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 25
+         transcript → playlist_transcripts_PLo3bMp8-JBuhgYEF4j8QYfJq5KnBduf5u\028_2A8CzEvwEpo_Soulcast with Shreans Daga _ Decoding Spiritual Quotes & Concepts _ Episode 25.txt
+
+CAPTIONS DISABLED
+----------------------------------------
+  [010] enL9CL-2CA0  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 41
+         Captions are disabled for this video
+  [012] MFsJxI4Wtn0  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 39
+         Captions are disabled for this video
+  [023] hJD2gQcrEp4  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 30
+         Captions are disabled for this video
+  [024] n1eZD3kCgLs  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 29
+         Captions are disabled for this video
+  [029] mulY7q9JeBo  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 24
+         Captions are disabled for this video
+  [030] 3SBi-d74bdo  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 23
+         Captions are disabled for this video
+
+NO TRANSCRIPT FOUND
+----------------------------------------
+  [034] AMn3Lkq8xIw  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 19
+         No transcript found for the requested languages
+  [038] aAg_aJII1q8  Soulcast with Shreans Daga | Ru-Ba-Ru with Rumi | Episode 15
+         No transcript found for the requested languages
+  [040] z_859kRJ1KE  Soulcast with Shreans Daga | Ru-Ba-Ru with Rumi | Episode 13
+         No transcript found for the requested languages
+  [041] g7jfOpjJ7Dc  Soulcast with Shreans Daga | Ru-Ba-Ru with Rumi | Episode 12
+         No transcript found for the requested languages
+  [042] qMpV_Qzib4w  SOULCAST with Shreans Daga | Ru-Ba-Ru with Rumi | Episode 11
+         No transcript found for the requested languages
+  [043] QIQh0B6T8Tk  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 9
+         No transcript found for the requested languages
+  [044] ALFMN-SloKA  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 8
+         No transcript found for the requested languages
+  [045] m3yTnC_l2WQ  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 7
+         No transcript found for the requested languages
+  [046] nVcDY47rnps  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 6
+         No transcript found for the requested languages
+  [047] f4pu8XrdAkU  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 5
+         No transcript found for the requested languages
+  [048] -Zg4bgd2Qc4  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 4
+         No transcript found for the requested languages
+  [049] NeDzVhA4LRA  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 3
+         No transcript found for the requested languages
+  [050] ENuSYyduyho  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 2
+         No transcript found for the requested languages
+  [051] RMOtjYKvCRI  Soulcast with Shreans Daga | Wisdom of Lao Tzu | Episode 1
+         No transcript found for the requested languages
+
+BLOCKED BY YOUTUBE
+----------------------------------------
+  [031] h8Tub8NDL8c  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 22
+         IP / request blocked by YouTube
+  [032] vdGZqxIoi9U  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 21
+         IP / request blocked by YouTube
+  [033] 7pFrHe7a2Ko  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 20
+         IP / request blocked by YouTube
+  [035] FZVXEYOkTJQ  Soulcast with Shreans Daga | Decoding Spiritual Quotes & Concepts | Episode 18
+         IP / request blocked by YouTube
+  [036] PzAaQMQcV3E  Soulcast with Shreans Daga | Ru-Ba-Ru with Rumi | Episode 17
+         IP / request blocked by YouTube
+  [037] fqGAUahRY40  Soulcast with Shreans Daga | Ru-Ba-Ru with Rumi | Episode 16
+         IP / request blocked by YouTube
+
+OTHER ERRORS
+----------------------------------------
+  [039] zFTJSeHYkMU  Soulcast with Shreans Daga | Ru-Ba-Ru with Rumi | Episode 14
+         SSLError: [SSL: DECRYPTION_FAILED_OR_BAD_RECORD_MAC] decryption failed or bad record mac (_ssl.c:2648)
+  [052] EFeX1sUQkY0  https://www.youtube.com/watch?v=EFeX1sUQkY0
+         
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=EFeX1sUQkY0! This is most likely caused by:
+
+The video is unplayable for the following reason: This video is private
+
+Add
+

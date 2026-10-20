@@ -9,6 +9,8 @@ REM ============================================================
 
 cd /d "%~dp0"
 
+set "FRONTEND_URL=http://127.0.0.1:5173"
+
 echo.
 echo  ========================================
 echo   PSSM Spiritual Text Work
@@ -56,9 +58,24 @@ if not exist "frontend\node_modules" (
   start "PSSM Frontend" cmd /k "cd /d ""%~dp0frontend"" && npm run dev"
 )
 
+REM Open frontend in Google Chrome (fallback to default browser if Chrome is unavailable)
+timeout /t 2 /nobreak >nul
+set "CHROME_EXE="
+if exist "%ProgramFiles%\Google\Chrome\Application\chrome.exe" set "CHROME_EXE=%ProgramFiles%\Google\Chrome\Application\chrome.exe"
+if not defined CHROME_EXE if exist "%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe" set "CHROME_EXE=%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe"
+if not defined CHROME_EXE if exist "%LocalAppData%\Google\Chrome\Application\chrome.exe" set "CHROME_EXE=%LocalAppData%\Google\Chrome\Application\chrome.exe"
+
+if defined CHROME_EXE (
+  echo [INFO] Opening frontend in Chrome...
+  start "" "%CHROME_EXE%" "%FRONTEND_URL%"
+) else (
+  echo [WARN] Chrome not found in common paths. Opening default browser instead...
+  start "" "%FRONTEND_URL%"
+)
+
 echo.
 echo  Backend  : http://127.0.0.1:8000
-echo  Frontend : http://127.0.0.1:5173
+echo  Frontend : %FRONTEND_URL%
 echo  API docs : http://127.0.0.1:8000/docs
 echo.
 echo  Two new windows were opened. Close those windows to stop the servers.

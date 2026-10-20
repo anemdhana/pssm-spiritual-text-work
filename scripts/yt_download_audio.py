@@ -30,12 +30,15 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 _DEFAULT_CONFIG = Path(__file__).parent.parent / "config" / "media-config.properties"
 _SPRING_PLACEHOLDER = re.compile(r"\$\{([^}]+)\}")
 _UNSAFE_CHARS = re.compile(r'[\\/:*?"<>|\x00-\x1f]')
 _MULTI_DASH = re.compile(r"-{2,}")
+_YTDLP_ATTEMPT_TIMEOUT_S = 180
 
 QUALITY_PRESETS_M4A = {
     "COMPACT_SIZE": "-c:a aac -b:a 80k -ar 44100 -ac 2",
@@ -92,13 +95,20 @@ def resolve_tool(tools_dir: Path, name: str) -> str:
 
 
 def resolve_ytdlp(tools_dir: Path) -> list[str]:
-    """Return command prefix for yt-dlp; prefers pip module to avoid PyInstaller issues."""
+    """Return command prefix for yt-dlp, preferring configured executable."""
+    exe = resolve_tool(tools_dir, "yt-dlp")
+    if exe != "yt-dlp":
+        return [exe]
+
+    # Prefer module when explicit executable is not configured/found.
     try:
         import yt_dlp  # noqa: F401
+
         return [sys.executable, "-m", "yt_dlp"]
     except ImportError:
         pass
-    return [resolve_tool(tools_dir, "yt-dlp")]
+
+    return ["yt-dlp"]
 
 
 def slugify(title: str, max_len: int = 120) -> str:
@@ -107,18 +117,28 @@ def slugify(title: str, max_len: int = 120) -> str:
     return slug[:max_len]
 
 
-def js_runtime_args() -> list[str]:
-    node = shutil.which("node") or shutil.which("node.exe")
-    if node:
-        return ["--js-runtimes", "node"]
-    return []
+def ytdlp_js_runtime_args(js_runtime: str) -> list[str]:
+    runtime = js_runtime.strip().lower()
+    if not runtime or runtime == "auto":
+        # Node runtime improves YouTube challenge solving for many videos.
+        if shutil.which("node") or shutil.which("node.exe"):
+            return ["--js-runtimes", "node"]
+        return []
+    if runtime in {"none", "off", "disable", "disabled"}:
+        return []
+    return ["--js-runtimes", runtime]
 
 
-def fetch_video_title(video_id: str, ytdlp: list[str], logger: logging.Logger) -> str:
+def fetch_video_title(
+    video_id: str,
+    ytdlp: list[str],
+    js_runtime: str,
+    logger: logging.Logger,
+) -> str:
     url = f"https://www.youtube.com/watch?v={video_id}"
     try:
         result = subprocess.run(
-            [*ytdlp, *js_runtime_args(), "--print", "title", "--no-playlist", url],
+            [*ytdlp, *ytdlp_js_runtime_args(js_runtime), "--print", "title", "--no-playlist", url],
             capture_output=True,
             text=True,
             timeout=60,
@@ -133,25 +153,157 @@ def fetch_video_title(video_id: str, ytdlp: list[str], logger: logging.Logger) -
     return ""
 
 
-def download_raw_audio(video_id: str, tmp_dir: Path, ytdlp: list[str], logger: logging.Logger) -> Path | None:
+def fetch_thumbnail_url(
+    video_id: str,
+    ytdlp: list[str],
+    js_runtime: str,
+    logger: logging.Logger,
+) -> str:
     url = f"https://www.youtube.com/watch?v={video_id}"
-    out_template = str(tmp_dir / "%(id)s.%(ext)s")
-    cmd = [*ytdlp, *js_runtime_args(), "--no-playlist", "-f", "bestaudio", "-o", out_template, url]
+    try:
+        result = subprocess.run(
+            [*ytdlp, *ytdlp_js_runtime_args(js_runtime), "--print", "thumbnail", "--no-playlist", url],
+            capture_output=True,
+            text=True,
+            timeout=60,
+        )
+        if result.returncode == 0 and result.stdout.strip():
+            thumb_url = result.stdout.strip().splitlines()[0]
+            logger.debug("  Thumbnail URL: %s", thumb_url)
+            return thumb_url
+        logger.debug("yt-dlp thumbnail stderr: %s", result.stderr.strip())
+    except Exception as exc:  # noqa: BLE001
+        logger.debug("Thumbnail URL fetch error: %s", exc)
+    return ""
 
-    logger.info("[1/2] Downloading raw audio …")
-    logger.debug("  cmd: %s", " ".join(cmd))
-    result = subprocess.run(cmd, capture_output=True, text=True)
-    if result.returncode != 0:
-        logger.error("yt-dlp failed (exit %d):\n%s", result.returncode, result.stderr.strip())
+
+def download_thumbnail_image(
+    video_id: str,
+    tmp_dir: Path,
+    ytdlp: list[str],
+    js_runtime: str,
+    logger: logging.Logger,
+) -> Path | None:
+    thumb_url = fetch_thumbnail_url(video_id, ytdlp, js_runtime, logger)
+    if not thumb_url:
         return None
 
-    for ext_glob in ("*.m4a", "*.webm", "*.opus", "*.mp4", "*.ogg", "*.mp3"):
-        found = list(tmp_dir.glob(ext_glob))
-        if found:
-            logger.info("  Raw audio: %s", found[0].name)
-            return found[0]
+    parsed = urllib.parse.urlparse(thumb_url)
+    ext = Path(parsed.path).suffix.lower()
+    if ext not in {".jpg", ".jpeg", ".png", ".webp"}:
+        ext = ".jpg"
 
-    logger.error("yt-dlp succeeded but no audio file was found in %s", tmp_dir)
+    thumb_file = tmp_dir / f"{video_id}_thumb{ext}"
+    try:
+        with urllib.request.urlopen(thumb_url, timeout=30) as resp:  # noqa: S310
+            thumb_file.write_bytes(resp.read())
+        if thumb_file.exists() and thumb_file.stat().st_size > 0:
+            logger.info("  Thumbnail: %s", thumb_file.name)
+            return thumb_file
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("Could not download thumbnail: %s", exc)
+    return None
+
+
+def download_raw_audio(
+    video_id: str,
+    tmp_dir: Path,
+    ytdlp: list[str],
+    ytdlp_format: str,
+    js_runtime: str,
+    logger: logging.Logger,
+    cookies_from_browser: str = "",
+    cookies_file: str = "",
+) -> Path | None:
+    url = f"https://www.youtube.com/watch?v={video_id}"
+    out_template = str(tmp_dir / "%(id)s.%(ext)s")
+    attempts: list[tuple[list[str], str]] = []
+    fmt = ytdlp_format.strip()
+    if fmt and fmt.lower() not in {"auto", "default", "config"}:
+        attempts.append((["-f", fmt], f"preferred format ({fmt})"))
+    else:
+        attempts.append(([], "default yt-dlp config"))
+
+    if not fmt or fmt.lower() in {"auto", "default", "config"}:
+        attempts.append((["-f", "bestaudio/best"], "fallback bestaudio"))
+    elif fmt != "bestaudio/best":
+        attempts.append((["-f", "bestaudio/best"], "fallback bestaudio"))
+
+    cookie_args: list[str] = []
+    if cookies_file:
+        cookie_args = ["--cookies", cookies_file]
+    elif cookies_from_browser:
+        cookie_args = ["--cookies-from-browser", cookies_from_browser]
+
+    logger.info("[1/2] Downloading raw audio via yt-dlp …")
+
+    for extra_args, label in attempts:
+        cmd = [
+            *ytdlp,
+            *cookie_args,
+            *ytdlp_js_runtime_args(js_runtime),
+            "--no-playlist",
+            "--retries",
+            "3",
+            "--fragment-retries",
+            "3",
+            "--socket-timeout",
+            "15",
+            *extra_args,
+            "-o",
+            out_template,
+            url,
+        ]
+
+        logger.debug("  yt-dlp attempt (%s): %s", label, " ".join(cmd))
+        try:
+            result = subprocess.run(
+                cmd,
+                capture_output=True,
+                text=True,
+                timeout=_YTDLP_ATTEMPT_TIMEOUT_S,
+            )
+        except subprocess.TimeoutExpired:
+            logger.warning(
+                "  yt-dlp attempt timed out after %ss (%s)",
+                _YTDLP_ATTEMPT_TIMEOUT_S,
+                label,
+            )
+            continue
+        if result.returncode != 0:
+            stderr_text = (result.stderr or "").strip()
+            logger.warning("  yt-dlp attempt failed (%s): exit=%d", label, result.returncode)
+            if stderr_text:
+                logger.debug("  yt-dlp stderr (%s): %s", label, stderr_text)
+                if "older than 90 days" in stderr_text:
+                    logger.error("Your yt-dlp looks outdated. Please run: yt-dlp -U")
+                if "HTTP Error 403" in stderr_text or "n challenge" in stderr_text:
+                    logger.error(
+                        "YouTube blocked this request (403 / challenge). "
+                        "Update yt-dlp and retry with browser cookies, e.g. --cookies-from-browser edge"
+                    )
+                if "Could not copy Chrome cookie database" in stderr_text:
+                    logger.error(
+                        "Browser cookie database is locked. Close Chromium-based browsers and retry, "
+                        "or export a cookies.txt file and pass --cookies-file <path>."
+                    )
+            continue
+
+        candidates = [
+            p
+            for p in tmp_dir.iterdir()
+            if p.is_file()
+            and p.stat().st_size > 0
+            and p.suffix.lower() not in {".part", ".ytdl", ".temp"}
+        ]
+        if candidates:
+            candidates.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+            logger.info("  Raw audio: %s", candidates[0].name)
+            return candidates[0]
+
+        logger.warning("  yt-dlp attempt produced no usable audio file (%s)", label)
+
+    logger.error("yt-dlp failed for all format attempts; no audio file was produced in %s", tmp_dir)
     return None
 
 
@@ -169,6 +321,11 @@ def convert_audio(
     start_time: str,
     end_time: str,
     ffmpeg: str,
+    thumbnail_image: Path | None,
+    title: str,
+    artist: str,
+    album: str,
+    video_id: str,
     logger: logging.Logger,
 ) -> bool:
     cmd = [ffmpeg, "-y"]
@@ -178,11 +335,42 @@ def convert_audio(
         cmd += ["-to", end_time]
 
     cmd += ["-i", str(source_audio)]
+    if thumbnail_image is not None:
+        cmd += ["-i", str(thumbnail_image)]
+
+    cmd += ["-map", "0:a:0"]
+    if thumbnail_image is not None:
+        cmd += ["-map", "1:v:0"]
+    else:
+        cmd += ["-vn"]
+    cmd += ["-sn", "-dn"]
+
+    if title:
+        cmd += ["-metadata", f"title={title}"]
+    if artist:
+        cmd += ["-metadata", f"artist={artist}"]
+    if album:
+        cmd += ["-metadata", f"album={album}"]
+    cmd += ["-metadata", f"comment=https://www.youtube.com/watch?v={video_id}"]
+
     cmd += shlex.split(codec_options_for(quality, output_format))
 
     if output_format == "m4a":
+        if thumbnail_image is not None:
+            cmd += ["-c:v", "mjpeg", "-disposition:v:0", "attached_pic"]
         cmd += ["-movflags", "+faststart"]
     else:
+        if thumbnail_image is not None:
+            cmd += [
+                "-c:v",
+                "mjpeg",
+                "-id3v2_version",
+                "3",
+                "-metadata:s:v",
+                "title=Album cover",
+                "-metadata:s:v",
+                "comment=Cover (front)",
+            ]
         cmd += ["-f", "mp3"]
 
     cmd += [str(target_audio)]
@@ -191,6 +379,23 @@ def convert_audio(
     logger.debug("  cmd: %s", " ".join(cmd))
     result = subprocess.run(cmd, capture_output=True, text=True)
     if result.returncode != 0:
+        if thumbnail_image is not None:
+            logger.warning("Thumbnail embedding failed; retrying conversion without thumbnail.")
+            return convert_audio(
+                source_audio=source_audio,
+                target_audio=target_audio,
+                quality=quality,
+                output_format=output_format,
+                start_time=start_time,
+                end_time=end_time,
+                ffmpeg=ffmpeg,
+                thumbnail_image=None,
+                title=title,
+                artist=artist,
+                album=album,
+                video_id=video_id,
+                logger=logger,
+            )
         logger.error("ffmpeg failed (exit %d):\n%s", result.returncode, result.stderr[-2000:])
         return False
 
@@ -236,6 +441,33 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p.add_argument("--output-format", default="", help="m4a or mp3")
     p.add_argument("--start", default="", help="Start time HH:MM:SS")
     p.add_argument("--end", default="", help="End time HH:MM:SS")
+    p.add_argument(
+        "--cookies-from-browser",
+        default="",
+        help="Pass browser cookies to yt-dlp (e.g. chrome, edge, firefox)",
+    )
+    p.add_argument(
+        "--cookies-file",
+        default="",
+        help="Path to Netscape cookies.txt file for yt-dlp (--cookies)",
+    )
+    p.add_argument(
+        "--js-runtime",
+        default="",
+        help="yt-dlp JS runtime: auto, node, deno, or none",
+    )
+    p.add_argument(
+        "--ytdlp-format",
+        default="",
+        help="yt-dlp format selector (e.g. bestaudio/best). Use 'config' to rely only on yt-dlp config.",
+    )
+    p.add_argument(
+        "--no-embed-thumbnail",
+        action="store_true",
+        help="Disable embedding YouTube thumbnail into output metadata",
+    )
+    p.add_argument("--metadata-artist", default="", help="Artist metadata value")
+    p.add_argument("--metadata-album", default="", help="Album metadata value")
     p.add_argument("--verbose", action="store_true", help="Enable DEBUG logs")
     return p
 
@@ -283,6 +515,11 @@ def main() -> int:
     output_format = prop("output_format", args.output_format, "m4a").strip().lower()
     start_time = prop("startTime", args.start).strip()
     end_time = prop("endTime", args.end).strip()
+    cookies_file = prop("cookies_file", args.cookies_file).strip()
+    js_runtime = prop("ytdlp_js_runtime", args.js_runtime, "auto").strip()
+    ytdlp_format = prop("ytdlp_format", args.ytdlp_format, "bestaudio/best").strip()
+    metadata_artist = prop("metadata_artist", args.metadata_artist).strip()
+    metadata_album = prop("metadata_album", args.metadata_album).strip()
 
     if quality not in QUALITY_PRESETS_M4A:
         logger.error("Invalid quality '%s'. Allowed: %s", quality, ", ".join(QUALITY_PRESETS_M4A.keys()))
@@ -296,15 +533,42 @@ def main() -> int:
     logger.info("Output fmt  : %s", output_format)
     logger.info("Start       : %s", start_time or "(none)")
     logger.info("End         : %s", end_time or "(none)")
+    if args.cookies_from_browser:
+        logger.info("Cookies     : %s", args.cookies_from_browser)
+    if cookies_file:
+        logger.info("Cookies file: %s", cookies_file)
+    logger.info("JS runtime  : %s", js_runtime)
+    logger.info("yt-dlp fmt  : %s", ytdlp_format)
+    logger.info("Thumb embed : %s", "off" if args.no_embed_thumbnail else "on")
+    if metadata_artist:
+        logger.info("Artist      : %s", metadata_artist)
+    if metadata_album:
+        logger.info("Album       : %s", metadata_album)
 
     with tempfile.TemporaryDirectory(prefix="ytdl_") as tmp_str:
         tmp_dir = Path(tmp_str)
 
-        title = fetch_video_title(video_id, ytdlp, logger)
+        title = fetch_video_title(video_id, ytdlp, js_runtime, logger)
         stem = slugify(title) if title else video_id
+        thumbnail_image: Path | None = None
+        if not args.no_embed_thumbnail:
+            thumbnail_image = download_thumbnail_image(video_id, tmp_dir, ytdlp, js_runtime, logger)
 
-        source_audio = download_raw_audio(video_id, tmp_dir, ytdlp, logger)
+        source_audio = download_raw_audio(
+            video_id,
+            tmp_dir,
+            ytdlp,
+            ytdlp_format,
+            js_runtime,
+            logger,
+            cookies_from_browser=args.cookies_from_browser.strip(),
+            cookies_file=cookies_file,
+        )
         if source_audio is None:
+            logger.error(
+                "Tip: Try passing cookies via browser or file, e.g. "
+                "--cookies-from-browser edge or --cookies-file C:\\path\\to\\cookies.txt"
+            )
             return 1
 
         out_name = f"{stem}-{quality.lower()}.{output_format}"
@@ -318,6 +582,11 @@ def main() -> int:
             start_time=start_time,
             end_time=end_time,
             ffmpeg=ffmpeg,
+            thumbnail_image=thumbnail_image,
+            title=title,
+            artist=metadata_artist,
+            album=metadata_album,
+            video_id=video_id,
             logger=logger,
         ):
             return 1

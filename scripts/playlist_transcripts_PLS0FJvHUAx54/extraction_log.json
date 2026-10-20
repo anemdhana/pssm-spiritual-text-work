@@ -1,0 +1,119 @@
+{
+  "playlist_id": "PLS0FJvHUAx54",
+  "finished_at": "2026-09-20T02:44:11.416077+00:00",
+  "output_dir": "C:\\Users\\dhana\\GitHub\\pssm-spiritual-text-work\\scripts\\playlist_transcripts_PLS0FJvHUAx54",
+  "totals": {
+    "total": 9,
+    "saved": 9,
+    "skipped": 0,
+    "disabled": 0,
+    "missing": 0,
+    "audio_saved": 0,
+    "audio_skipped": 0,
+    "audio_failed": 0,
+    "unavailable": 0,
+    "blocked": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "index": 1,
+      "video_id": "f1sW2sFPZeQ",
+      "title": "The Real Secret of What Happens After Death… This is What God Said! | Kalyani Sri | Swadhyayayoga...",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\001_f1sW2sFPZeQ_The Real Secret of What Happens After Death… This is What God Said! _ Kalyani Sr.txt",
+      "language": "te",
+      "segment_count": 1542,
+      "audio_file": null
+    },
+    {
+      "index": 2,
+      "video_id": "b1cA7Lr_hsg",
+      "title": "Live: Swadhyaya Yogam | Kalyani Sri #swadhyayayogam #conversationwithgod Ep5 @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\002_b1cA7Lr_hsg_Live_ Swadhyaya Yogam _ Kalyani Sri #swadhyayayogam #conversationwithgod Ep5 @PM.txt",
+      "language": "en-US",
+      "segment_count": 1304,
+      "audio_file": null
+    },
+    {
+      "index": 3,
+      "video_id": "kiEnM-E64js",
+      "title": "Why That Person Came Into Your Life..? This Is The Real Reason..! | Kalyani Sri | Swadhyayayogam ...",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\003_kiEnM-E64js_Why That Person Came Into Your Life.._ This Is The Real Reason..! _ Kalyani Sri.txt",
+      "language": "en-US",
+      "segment_count": 901,
+      "audio_file": null
+    },
+    {
+      "index": 4,
+      "video_id": "Ap9FI0ovH94",
+      "title": "To Get Closer to God… These 10 Traits Are Essential..! | Kalyani Sri | #swadhyayayogam | EP 3",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\004_Ap9FI0ovH94_To Get Closer to God… These 10 Traits Are Essential..! _ Kalyani Sri _ #swadhyay.txt",
+      "language": "te",
+      "segment_count": 1212,
+      "audio_file": null
+    },
+    {
+      "index": 5,
+      "video_id": "YOvadXrIZpU",
+      "title": "Your Thoughts Create Your Life..! This is the Great Truth Told by God..! | Kalyani Sri | EP 2",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\005_YOvadXrIZpU_Your Thoughts Create Your Life..! This is the Great Truth Told by God..! _ Kalya.txt",
+      "language": "te",
+      "segment_count": 1301,
+      "audio_file": null
+    },
+    {
+      "index": 6,
+      "video_id": "ZJr4b2zEDr8",
+      "title": "Live: Swadhyaya Yogam | Kalyani Sri #swadhyayayogam #conversationwithgod Ep3 @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\006_ZJr4b2zEDr8_Live_ Swadhyaya Yogam _ Kalyani Sri #swadhyayayogam #conversationwithgod Ep3 @PM.txt",
+      "language": "te",
+      "segment_count": 1211,
+      "audio_file": null
+    },
+    {
+      "index": 7,
+      "video_id": "JmyR_jSTvKg",
+      "title": "Live: Swadhyaya Yogam | Kalyani Sri Garu #swadhyayayogam #conversationwithgod Ep2 @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\007_JmyR_jSTvKg_Live_ Swadhyaya Yogam _ Kalyani Sri Garu #swadhyayayogam #conversationwithgod Ep.txt",
+      "language": "te",
+      "segment_count": 1303,
+      "audio_file": null
+    },
+    {
+      "index": 8,
+      "video_id": "1wcFuwUcnkc",
+      "title": "One book can change our life..! | Kalyani Sri | #swadhyayayogam #conversationwithgod",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\008_1wcFuwUcnkc_One book can change our life..! _ Kalyani Sri _ #swadhyayayogam #conversationwit.txt",
+      "language": "te",
+      "segment_count": 1238,
+      "audio_file": null
+    },
+    {
+      "index": 9,
+      "video_id": "2OO3Oq3VPmo",
+      "title": "Live: Swadhyaya Yoga | Kalyani Sri Garu #swadhyayayogam #conversationswithgod @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLS0FJvHUAx54\\009_2OO3Oq3VPmo_Live_ Swadhyaya Yoga _ Kalyani Sri Garu #swadhyayayogam #conversationswithgod @P.txt",
+      "language": "te",
+      "segment_count": 1237,
+      "audio_file": null
+    }
+  ]
+}

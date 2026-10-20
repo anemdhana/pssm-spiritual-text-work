@@ -1,0 +1,108 @@
+{
+  "playlist_id": "PLUMoVsziQAi4",
+  "finished_at": "2026-09-20T02:35:31.663094+00:00",
+  "output_dir": "C:\\Users\\dhana\\GitHub\\pssm-spiritual-text-work\\scripts\\playlist_transcripts_PLUMoVsziQAi4",
+  "totals": {
+    "total": 8,
+    "saved": 8,
+    "skipped": 0,
+    "disabled": 0,
+    "missing": 0,
+    "audio_saved": 0,
+    "audio_skipped": 0,
+    "audio_failed": 0,
+    "unavailable": 0,
+    "blocked": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "index": 1,
+      "video_id": "x1AB2DGTTiI",
+      "title": "Does one word—\"you’re useless\"—haunt you for a lifetime? Svadhyaya Yoga | Bharathi@PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLUMoVsziQAi4\\001_x1AB2DGTTiI_Does one word—_you’re useless_—haunt you for a lifetime_ Svadhyaya Yoga _ Bharat.txt",
+      "language": "en-US",
+      "segment_count": 1336,
+      "audio_file": null
+    },
+    {
+      "index": 2,
+      "video_id": "NrwWIcXFKbM",
+      "title": "Live: Day 04: Swadhyaya Yoga | Bhavana Shakti - The Power of Emotion | Bharathi | @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLUMoVsziQAi4\\002_NrwWIcXFKbM_Live_ Day 04_ Swadhyaya Yoga _ Bhavana Shakti - The Power of Emotion _ Bharathi.txt",
+      "language": "en-US",
+      "segment_count": 1351,
+      "audio_file": null
+    },
+    {
+      "index": 3,
+      "video_id": "82no0-Oke-c",
+      "title": "మనసే మూషికం..దాన్ని జయించినవాడే గణపతి | స్వాధ్యాయయోగం | భావనాశక్తి - The Power of Emotion | Bharathi",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLUMoVsziQAi4\\003_82no0-Oke-c_మనసే మూషికం..దాన్ని జయించినవాడే గణపతి _ స్వాధ్యాయయోగం _ భావనాశక్తి - The Power o.txt",
+      "language": "te",
+      "segment_count": 1426,
+      "audio_file": null
+    },
+    {
+      "index": 4,
+      "video_id": "WJ1btcmJknI",
+      "title": "Live: Day 03: Svadhyaya Yoga | The Power of Emotion | Bharathi | @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLUMoVsziQAi4\\004_WJ1btcmJknI_Live_ Day 03_ Svadhyaya Yoga _ The Power of Emotion _ Bharathi _ @PMCDigitalChan.txt",
+      "language": "te",
+      "segment_count": 1426,
+      "audio_file": null
+    },
+    {
+      "index": 5,
+      "video_id": "lVAJzoSeQ1s",
+      "title": "If there is a reason… is it love? The one who loves you… is you! | Day 02: Swadhyay Yoga | Bharathi",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLUMoVsziQAi4\\005_lVAJzoSeQ1s_If there is a reason… is it love_ The one who loves you… is you! _ Day 02_ Swadh.txt",
+      "language": "te",
+      "segment_count": 1494,
+      "audio_file": null
+    },
+    {
+      "index": 6,
+      "video_id": "ZFmha2cnzZk",
+      "title": "Live: Day 02: Swadhyaya Yoga | Bhavana Shakti - The Power of Emotion | Bharathi | @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLUMoVsziQAi4\\006_ZFmha2cnzZk_Live_ Day 02_ Swadhyaya Yoga _ Bhavana Shakti - The Power of Emotion _ Bharathi.txt",
+      "language": "te",
+      "segment_count": 1495,
+      "audio_file": null
+    },
+    {
+      "index": 7,
+      "video_id": "he7THxnp654",
+      "title": "Your Thoughts Create Your Life! As You Think, So You Become! | Swadhyaya Yogam | @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLUMoVsziQAi4\\007_he7THxnp654_Your Thoughts Create Your Life! As You Think, So You Become! _ Swadhyaya Yogam.txt",
+      "language": "te",
+      "segment_count": 1458,
+      "audio_file": null
+    },
+    {
+      "index": 8,
+      "video_id": "1TAz2nEKJ_g",
+      "title": "Live: Day 01: Svadhyaya Yoga | The Power of Emotion | Bharathi | @PMCDigitalChannel",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLUMoVsziQAi4\\008_1TAz2nEKJ_g_Live_ Day 01_ Svadhyaya Yoga _ The Power of Emotion _ Bharathi _ @PMCDigitalChan.txt",
+      "language": "te",
+      "segment_count": 1459,
+      "audio_file": null
+    }
+  ]
+}

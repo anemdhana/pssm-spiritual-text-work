@@ -1,0 +1,69 @@
+======================================================================
+YOUTUBE PLAYLIST TRANSCRIPT EXTRACTION LOG
+======================================================================
+Playlist ID : PLBCD1D6FDB1CD3B53
+URL         : https://www.youtube.com/playlist?list=PLBCD1D6FDB1CD3B53
+Finished at : 2026-09-12 04:32:21 UTC
+Output dir  : C:\Users\dhana\GitHub\pssm-spiritual-text-work\scripts\playlist_transcripts_PLBCD1D6FDB1CD3B53
+
+SUMMARY
+----------------------------------------
+  Total videos          : 19
+  Transcripts saved     : 2
+  Already had transcript: 14
+  Captions disabled     : 3
+  No transcript         : 0
+  Audio fallback saved  : 0
+  Audio already existed : 0
+  Audio fallback failed : 0
+  Unavailable           : 0
+  Blocked               : 0
+  Other errors          : 0
+
+TRANSCRIPTS SAVED
+----------------------------------------
+  [018] mtKbgITSerc  Lankanam Parama Aushadham | 9 Sutras for Total Health (Telugu) | Brahmarshi Pitamaha Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\018_mtKbgITSerc_Lankanam Parama Aushadham _ 9 Sutras for Total Health (Telugu) _ Brahmarshi Pita.txt
+  [019] MjJj7Y58RnA  Pyramid Sajjana Sangatyam Movement (PSSM) | Brahmarshi Pitamaha Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\019_MjJj7Y58RnA_Pyramid Sajjana Sangatyam Movement (PSSM) _ Brahmarshi Pitamaha Patriji.txt
+
+SKIPPED (already had transcript)
+----------------------------------------
+  [002] FBPqNT3TseQ  "Sadananda Yogi" by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\002_FBPqNT3TseQ_Sadananda Yogi_ by Brahmarshi Patriji.txt
+  [003] EAlUHX3RRS0  Adhyatmika Shastram by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\003_EAlUHX3RRS0_Adhyatmika Shastram by Brahmarshi Patriji.txt
+  [005] 5uag_qYLZ4k  Pyramid Adbutha Shakti by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\005_5uag_qYLZ4k_Pyramid Adbutha Shakti by Brahmarshi Patriji.txt
+  [006] v50GFkYvWrE  Patanjali Dhyana Shastram by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\006_v50GFkYvWrE_Patanjali Dhyana Shastram by Brahmarshi Patriji.txt
+  [007] 5n8-7BbIhjg  "Tritatvam - Part 1" by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\007_5n8-7BbIhjg_Tritatvam - Part 1_ by Brahmarshi Patriji.txt
+  [008] YGrjmS6ItIo  Chaturvidha Purushartha by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\008_YGrjmS6ItIo_Chaturvidha Purushartha by Brahmarshi Patriji.txt
+  [009] IIqz2AYP2no  "Tritatvam - Part 2" by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\009_IIqz2AYP2no_Tritatvam - Part 2_ by Brahmarshi Patriji.txt
+  [011] x5GnruvgAZc  "Acharalu Antararthalu" by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\011_x5GnruvgAZc_Acharalu Antararthalu_ by Brahmarshi Patriji.txt
+  [012] ReSsLMvSTS8  "Adhyatmika Shastram" by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\012_ReSsLMvSTS8_Adhyatmika Shastram_ by Brahmarshi Patriji.txt
+  [013] ImLmVjWrSJ4  "Jnana Yogam" by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\013_ImLmVjWrSJ4_Jnana Yogam_ by Brahmarshi Patriji.txt
+  [014] CPEcILs-or4  "Dhyanam - Anapanasati - Part - 1" - Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\014_CPEcILs-or4_Dhyanam - Anapanasati - Part - 1_ - Brahmarshi Patriji.txt
+  [015] X52lLPfb2eM  "Dhyanam Valla Labhalu" - Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\015_X52lLPfb2eM_Dhyanam Valla Labhalu_ - Brahmarshi Patriji.txt
+  [016] ZaSgtlaVHS4  Yogi Vemana by Brahmarshi Patriji
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\016_ZaSgtlaVHS4_Yogi Vemana by Brahmarshi Patriji.txt
+  [017] WfBVwXvki5w  Siddhi Buddhi || Brahmarshi Pitamaha Patriji Message || August 24th
+         transcript → playlist_transcripts_PLBCD1D6FDB1CD3B53\017_WfBVwXvki5w_Siddhi Buddhi __ Brahmarshi Pitamaha Patriji Message __ August 24th.txt
+
+CAPTIONS DISABLED
+----------------------------------------
+  [001] Lb3vp8W3gZ4  Buddhudu Ashtanga Yogam by Brahmarshi Patriji
+         Captions are disabled for this video
+  [004] fnTV-b8UWzc  Appo Deepo Bhava by Brahmarshi Patriji
+         Captions are disabled for this video
+  [010] 47FjyVxU3c0  "Satyameva Jayate" by Brahmarshi Patriji
+         Captions are disabled for this video
+

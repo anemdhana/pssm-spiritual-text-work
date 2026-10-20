@@ -1,0 +1,97 @@
+{
+  "playlist_id": "PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob",
+  "finished_at": "2026-09-28T07:33:50.947947+00:00",
+  "output_dir": "C:\\Users\\dhana\\GitHub\\pssm-spiritual-text-work\\scripts\\playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob",
+  "totals": {
+    "total": 7,
+    "saved": 7,
+    "skipped": 0,
+    "disabled": 0,
+    "missing": 0,
+    "audio_saved": 0,
+    "audio_skipped": 0,
+    "audio_failed": 0,
+    "unavailable": 0,
+    "blocked": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "index": 1,
+      "video_id": "vd_fCdCET00",
+      "title": "జ్ఞానోదయం on Pitru Paksha - Family Spirit by Harika Suri - Day 170",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\\001_vd_fCdCET00_జ్ఞానోదయం on Pitru Paksha - Family Spirit by Harika Suri - Day 170.txt",
+      "language": "te",
+      "segment_count": 1602,
+      "audio_file": null
+    },
+    {
+      "index": 2,
+      "video_id": "4evpFQrW0RE",
+      "title": "జ్ఞానోదయం on Pitru Paksha - Belonging by Kiran Anumalasetty - Day 171",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\\002_4evpFQrW0RE_జ్ఞానోదయం on Pitru Paksha - Belonging by Kiran Anumalasetty - Day 171.txt",
+      "language": "te",
+      "segment_count": 1691,
+      "audio_file": null
+    },
+    {
+      "index": 3,
+      "video_id": "mzDn9RLAaYY",
+      "title": "జ్ఞానోదయం on Pitru Paksha - Hierarchy and Order by M. Sura Reddy - Day 172",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\\003_mzDn9RLAaYY_జ్ఞానోదయం on Pitru Paksha - Hierarchy and Order by M. Sura Reddy - Day 172.txt",
+      "language": "te",
+      "segment_count": 1794,
+      "audio_file": null
+    },
+    {
+      "index": 4,
+      "video_id": "LRO0YcpMvH8",
+      "title": "జ్ఞానోదయం on Pitru Paksha - Mother Line by Harika Suri - Day 173",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\\004_LRO0YcpMvH8_జ్ఞానోదయం on Pitru Paksha - Mother Line by Harika Suri - Day 173.txt",
+      "language": "te",
+      "segment_count": 2259,
+      "audio_file": null
+    },
+    {
+      "index": 5,
+      "video_id": "uVj4GU6ldgs",
+      "title": "జ్ఞానోదయం on Pitru Paksha - Father Line by M. Pavan Kumar - Day 174",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\\005_uVj4GU6ldgs_జ్ఞానోదయం on Pitru Paksha - Father Line by M. Pavan Kumar - Day 174.txt",
+      "language": "te",
+      "segment_count": 2645,
+      "audio_file": null
+    },
+    {
+      "index": 6,
+      "video_id": "IsizzSjwnv0",
+      "title": "జ్ఞానోదయం on Pitru Paksha - Taking Strength from the Lineage by M. Pavan Kumar - Day 175",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\\006_IsizzSjwnv0_జ్ఞానోదయం on Pitru Paksha - Taking Strength from the Lineage by M. Pavan Kumar -.txt",
+      "language": "te",
+      "segment_count": 1916,
+      "audio_file": null
+    },
+    {
+      "index": 7,
+      "video_id": "Js6fUtsiLtA",
+      "title": "జ్ఞానోదయం on Pitru Paksha - Integration Ritual by Kiran Anumalasetty - Day 176",
+      "status": "saved",
+      "message": "OK",
+      "output_file": "playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\\007_Js6fUtsiLtA_జ్ఞానోదయం on Pitru Paksha - Integration Ritual by Kiran Anumalasetty - Day 176.txt",
+      "language": "te",
+      "segment_count": 1794,
+      "audio_file": null
+    }
+  ]
+}

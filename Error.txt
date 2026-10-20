@@ -1,0 +1,29 @@
+20:53:33  INFO      Video ID    : jyU2LgSZMAQ
+20:53:33  INFO      Quality     : COMPACT_MUSIC_INSTRUMENTAL
+20:53:33  INFO      Output fmt  : m4a
+20:53:33  INFO      Start       : 00:00:00
+20:53:33  INFO      End         : (none)
+20:53:33  INFO      Cookies file: C:\Users\dhana\Downloads\www.youtube.com_cookies.txt
+20:53:33  INFO      JS runtime  : auto
+20:53:37  INFO        Title: Flute Music for Meditation by Brahmarshi Patriji
+20:53:37  INFO      [1/2] Downloading raw audio via yt-dlp …
+20:55:11  INFO        Raw audio: jyU2LgSZMAQ.mkv
+20:55:11  INFO      [2/2] Converting to COMPACT_MUSIC_INSTRUMENTAL (m4a) …
+21:01:43  ERROR     ffmpeg failed (exit 4294967295):
+13993 fps= 37 q=28.0 size=  132096KiB time=00:09:19.64 bitrate=1933.6kbits/s speed=1.46x elapsed=0:06:23.20
+frame=14017 fps= 37 q=28.0 size=  132352KiB time=00:09:20.60 bitrate=1934.0kbits/s speed=1.46x elapsed=0:06:23.71
+frame=14032 fps= 37 q=28.0 size=  132608KiB time=00:09:21.16 bitrate=1935.9kbits/s speed=1.46x elapsed=0:06:24.23
+frame=14057 fps= 37 q=28.0 size=  132608KiB time=00:09:22.20 bitrate=1932.3kbits/s speed=1.46x elapsed=0:06:24.77
+frame=14074 fps= 37 q=28.0 size=  132864KiB time=00:09:22.88 bitrate=1933.7kbits/s speed=1.46x elapsed=0:06:25.28
+frame=14090 fps= 37 q=28.0 size=  133120KiB time=00:09:23.44 bitrate=1935.5kbits/s speed=1.46x elapsed=0:06:25.82
+frame=14112 fps= 37 q=28.0 size=  133376KiB time=00:09:24.40 bitrate=1935.9kbits/s speed=1.46x elapsed=0:06:26.36
+frame=14136 fps= 37 q=28.0 size=  133376KiB time=00:09:25.36 bitrate=1932.6kbits/s speed=1.46x elapsed=0:06:26.87
+frame=14161 fps= 37 q=28.0 size=  133632KiB time=00:09:26.36 bitrate=1932.9kbits/s speed=1.46x elapsed=0:06:27.38
+frame=14186 fps= 37 q=28.0 size=  133888KiB time=00:09:27.24 bitrate=1933.6kbits/s speed=1.46x elapsed=0:06:27.93
+frame=14201 fps= 37 q=28.0 size=  133888KiB time=00:09:27.96 bitrate=1931.1kbits/s speed=1.46x elapsed=0:06:28.48
+frame=14227 fps= 37 q=28.0 size=  134144KiB time=00:09:29.00 bitrate=1931.3kbits/s speed=1.46x elapsed=0:06:29.00
+frame=14244 fps= 37 q=28.0 size=  134400KiB time=00:09:29.64 bitrate=1932.8kbits/s speed=1.46x elapsed=0:06:29.51
+frame=14265 fps= 37 q=28.0 size=  134656KiB time=00:09:30.52 bitrate=1933.5kbits/s speed=1.46x elapsed=0:06:30.04
+frame=14281 fps= 37 q=28.0 size=  134656KiB time=00:09:31.08 bitrate=1931.6kbits/s speed=1.46x elapsed=0:06:30.56
+frame=14303 fps= 37 q=28.0 size=  134912KiB time=00:09:32.04 bitrate=1932.0kbits/s speed=1.46x elapsed=0:06:31.10
+frame=14320 fps= 37 q=28.0 size=  135168KiB time=00:09:32.68 bitrate=1933.5kbits/s speed=1.46x elapsed=0:06:31.64

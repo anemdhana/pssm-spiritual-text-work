@@ -1,0 +1,39 @@
+======================================================================
+YOUTUBE PLAYLIST TRANSCRIPT EXTRACTION LOG
+======================================================================
+Playlist ID : PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob
+URL         : https://www.youtube.com/playlist?list=PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob
+Finished at : 2026-09-28 07:33:50 UTC
+Output dir  : C:\Users\dhana\GitHub\pssm-spiritual-text-work\scripts\playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob
+
+SUMMARY
+----------------------------------------
+  Total videos          : 7
+  Transcripts saved     : 7
+  Already had transcript: 0
+  Captions disabled     : 0
+  No transcript         : 0
+  Audio fallback saved  : 0
+  Audio already existed : 0
+  Audio fallback failed : 0
+  Unavailable           : 0
+  Blocked               : 0
+  Other errors          : 0
+
+TRANSCRIPTS SAVED
+----------------------------------------
+  [001] vd_fCdCET00  జ్ఞానోదయం on Pitru Paksha - Family Spirit by Harika Suri - Day 170
+         transcript → playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\001_vd_fCdCET00_జ్ఞానోదయం on Pitru Paksha - Family Spirit by Harika Suri - Day 170.txt
+  [002] 4evpFQrW0RE  జ్ఞానోదయం on Pitru Paksha - Belonging by Kiran Anumalasetty - Day 171
+         transcript → playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\002_4evpFQrW0RE_జ్ఞానోదయం on Pitru Paksha - Belonging by Kiran Anumalasetty - Day 171.txt
+  [003] mzDn9RLAaYY  జ్ఞానోదయం on Pitru Paksha - Hierarchy and Order by M. Sura Reddy - Day 172
+         transcript → playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\003_mzDn9RLAaYY_జ్ఞానోదయం on Pitru Paksha - Hierarchy and Order by M. Sura Reddy - Day 172.txt
+  [004] LRO0YcpMvH8  జ్ఞానోదయం on Pitru Paksha - Mother Line by Harika Suri - Day 173
+         transcript → playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\004_LRO0YcpMvH8_జ్ఞానోదయం on Pitru Paksha - Mother Line by Harika Suri - Day 173.txt
+  [005] uVj4GU6ldgs  జ్ఞానోదయం on Pitru Paksha - Father Line by M. Pavan Kumar - Day 174
+         transcript → playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\005_uVj4GU6ldgs_జ్ఞానోదయం on Pitru Paksha - Father Line by M. Pavan Kumar - Day 174.txt
+  [006] IsizzSjwnv0  జ్ఞానోదయం on Pitru Paksha - Taking Strength from the Lineage by M. Pavan Kumar - Day 175
+         transcript → playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\006_IsizzSjwnv0_జ్ఞానోదయం on Pitru Paksha - Taking Strength from the Lineage by M. Pavan Kumar -.txt
+  [007] Js6fUtsiLtA  జ్ఞానోదయం on Pitru Paksha - Integration Ritual by Kiran Anumalasetty - Day 176
+         transcript → playlist_transcripts_PLT6lIcOhPFQoY3uvhI_qJmFDcFW85m4ob\007_Js6fUtsiLtA_జ్ఞానోదయం on Pitru Paksha - Integration Ritual by Kiran Anumalasetty - Day 176.txt
+

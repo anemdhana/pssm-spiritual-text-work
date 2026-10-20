@@ -1,0 +1,170 @@
+======================================================================
+YOUTUBE PLAYLIST TRANSCRIPT EXTRACTION LOG
+======================================================================
+Playlist ID : PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-
+URL         : https://www.youtube.com/playlist?list=PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-
+Finished at : 2026-09-12 14:54:32 UTC
+Output dir  : C:\Users\dhana\GitHub\pssm-spiritual-text-work\scripts\playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-
+
+SUMMARY
+----------------------------------------
+  Total videos          : 64
+  Transcripts saved     : 22
+  Already had transcript: 0
+  Captions disabled     : 1
+  No transcript         : 37
+  Audio fallback saved  : 0
+  Audio already existed : 0
+  Audio fallback failed : 0
+  Unavailable           : 0
+  Blocked               : 3
+  Other errors          : 1
+
+TRANSCRIPTS SAVED
+----------------------------------------
+  [001] 0oFDky6yZlE  Episode 1 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\001_0oFDky6yZlE_Episode 1 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [002] fv5HeQfuvAc  Episode 2 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\002_fv5HeQfuvAc_Episode 2 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [003] pKtH9KkP5T4  Episode 3 Sakshi - Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\003_pKtH9KkP5T4_Episode 3 Sakshi - Brahmavidwanmani Saroja Gullapalli.txt
+  [004] TxNZl4PyQCw  Episode 4 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\004_TxNZl4PyQCw_Episode 4 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [005] Xe6YdC4k-Rg  Episode 5 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\005_Xe6YdC4k-Rg_Episode 5 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [006] Ixc_ZvP6ZKM  Episode 6 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\006_Ixc_ZvP6ZKM_Episode 6 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [007] 9e_IlWMQeg4  Episode 7 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\007_9e_IlWMQeg4_Episode 7 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [008] kIgZIxHB7Lw  Episode 8 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\008_kIgZIxHB7Lw_Episode 8 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [009] 2FXlMrQ6yFM  Episode 9 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\009_2FXlMrQ6yFM_Episode 9 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [010] MQACkuUez50  Episode 10 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\010_MQACkuUez50_Episode 10 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [011] bA_HSn_hR2Y  Episode 11 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\011_bA_HSn_hR2Y_Episode 11 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [012] 2M1yYFqDhlE  Episode 12 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\012_2M1yYFqDhlE_Episode 12 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [013] G5H1o659iC8  Episode 13 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\013_G5H1o659iC8_Episode 13 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [014] MUifig3l-zQ  Episode 14 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\014_MUifig3l-zQ_Episode 14 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [015] WrWIxud7OBQ  Episode 15 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\015_WrWIxud7OBQ_Episode 15 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [016] ePz2H2O0sZo  Episode 16 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\016_ePz2H2O0sZo_Episode 16 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [017] TIRYTlnMhH0  Episode 17 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\017_TIRYTlnMhH0_Episode 17 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [018] FmxKlg_lMHo  Episode 18 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\018_FmxKlg_lMHo_Episode 18 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [019] tij8j_TmIiQ  Episode 19 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\019_tij8j_TmIiQ_Episode 19 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [020] __sV4XtDMi0  Episode 20 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\020___sV4XtDMi0_Episode 20 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [021] -a-MVDmCI9g  Episode 21 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\021_-a-MVDmCI9g_Episode 21 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+  [022] rIiivdKs6Ho  Episode 22 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         transcript → playlist_transcripts_PLFqUNJjMIP86f6WgIAbG8cvRvfxcED_O-\022_rIiivdKs6Ho_Episode 22 సాక్షి- Brahmavidwanmani Saroja Gullapalli.txt
+
+CAPTIONS DISABLED
+----------------------------------------
+  [053] p9RPDoTJ6jk  Episode 53 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         Captions are disabled for this video
+
+NO TRANSCRIPT FOUND
+----------------------------------------
+  [026] t-ZaPHIbjSo  Episode 26 Sakshi - Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [027] q3xOwYcmrXA  Episode 27 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [028] W99pvAeOdl4  Episode 28 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [029] 7sCrpfF5e4s  Episode 29 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [030] VBtB8gxnEpk  Episode 30 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [031] sDmCZngkTTI  Episode 31 Sakshi - Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [032] g4LMHheNnpE  Episode 32 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [033] d8YmJFmbHtU  Episode 33 Sakshi - Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [034] yhfPE_x8JqA  Episode 34 Sakshi - Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [035] k6Zca44-PnI  Episode 35 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [036] bUvK0eA65fc  Episode 36 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [037] wYtFjaVeS3U  Episode 37 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [038] ql3i8dQOxNM  Episode 38 Sakshi - Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [039] tDGsqZe5AV0  Episode 39 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [040] rz3swqHK6wc  Episode 40 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [041] 8ghMhfBjprY  Episode 41 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [042] LP7IfWtlLZg  Episode 42 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [043] zUHir6Nw6b4  Episode 43 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [044] LMwHsiHy4rI  Episode 44 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [045] khjeQjldxO0  Episode 45 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [046] 112gS2S0bgc  Episode 46 Sakshi - Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [047] 6kBgBjGft_E  Episode 47 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [048] d3y_HT3d-48  Episode 48 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [049] ZqkWf55Cs2Y  Episode 49 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [050] WWLS9tSbs0s  Episode 50 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [051] OscabGsv_dE  Episode 51 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [052] F79JMIOQgec  Episode 52 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [054] dAF4IpHLgXY  Episode 54 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [056] Kn75ryvmCR0  Episode 55 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [057] wssJ0ygb57w  Episode 56 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [058] dmE8XidkNkQ  Episode 57 Witness- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [059] 4UG2Y9jh3sc  Episode 58 Witness- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [060] 5XOqlfYhiCg  Episode 59 Witness- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [061] Xy3jFxN7Txg  Episode 60 Witness- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [062] H1GIP_ejs5E  Episode 61 Witness- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [063] yFsx_9O0ojE  Episode 62 Witness- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+  [064] mrjqryTg0X0  Episode 63 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         No transcript found for the requested languages
+
+BLOCKED BY YOUTUBE
+----------------------------------------
+  [023] ___rfol6gVQ  Episode 23 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         IP / request blocked by YouTube
+  [024] BC1YFDpR_nI  Episode 24 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         IP / request blocked by YouTube
+  [025] 7BB28cEQHuA  Episode 25 సాక్షి- Brahmavidwanmani Saroja Gullapalli
+         IP / request blocked by YouTube
+
+OTHER ERRORS
+----------------------------------------
+  [055] ivYsm4rPU6I  https://www.youtube.com/watch?v=ivYsm4rPU6I
+         
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ivYsm4rPU6I! This is most likely caused by:
+
+The video is unplayable for the following reason: This video is private
+
+Add
+

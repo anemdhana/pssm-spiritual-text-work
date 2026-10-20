@@ -1,0 +1,8 @@
+python yt_download_audio.py --video-id _MCb0WFosbM --start 00:00:00 --end 00:16:15 --quality COMPACT_MUSIC_INSTRUMENTAL --cookies-file "C:\Users\dhana\Downloads\www.youtube.com_cookies.txt"
+
+
+python scripts/audio_lufs_normalize_playlist.py `
+  --playlist "C:\Users\dhana\media-files\beginner-30mins-patriji-flute.m3u" `
+  --write-playlist `
+  --export-flac `
+  --ffmpeg-cmd "C:\Users\dhana\pssm-music-playlist-tools\ffmpeg.exe"

@@ -1,0 +1,47 @@
+======================================================================
+YOUTUBE PLAYLIST TRANSCRIPT EXTRACTION LOG
+======================================================================
+Playlist ID : PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp
+URL         : https://www.youtube.com/playlist?list=PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp
+Finished at : 2026-10-13 08:28:46 UTC
+Output dir  : C:\Users\dhana\GitHub\pssm-spiritual-text-work\scripts\playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp
+
+SUMMARY
+----------------------------------------
+  Total videos          : 11
+  Transcripts saved     : 11
+  Already had transcript: 0
+  Captions disabled     : 0
+  No transcript         : 0
+  Audio fallback saved  : 0
+  Audio already existed : 0
+  Audio fallback failed : 0
+  Unavailable           : 0
+  Blocked               : 0
+  Other errors          : 0
+
+TRANSCRIPTS SAVED
+----------------------------------------
+  [001] x3Gm9rRg2wo  జ్ఞానోదయం on Navratri Series Day 1 - Shailaputri by Harika Suri - Day 177
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\001_x3Gm9rRg2wo_జ్ఞానోదయం on Navratri Series Day 1 - Shailaputri by Harika Suri - Day 177.txt
+  [002] mlK0aheZNgU  జ్ఞానోదయం on Navratri Series - Day 2 - Brahmacharini Devi by Kiran Anumalasetty - Day 178
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\002_mlK0aheZNgU_జ్ఞానోదయం on Navratri Series - Day 2 - Brahmacharini Devi by Kiran Anumalasetty.txt
+  [003] DGykKiE7oBk  జ్ఞానోదయం on Navratri Series - Day 3 - Chandraghanta Devi by Sowmya Krishna Mohan - Day 179
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\003_DGykKiE7oBk_జ్ఞానోదయం on Navratri Series - Day 3 - Chandraghanta Devi by Sowmya Krishna Moha.txt
+  [004] sk9pWeK8tRw  జ్ఞానోదయం on Navratri Series - Day 4 - Kushmanda Devi - Day 180
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\004_sk9pWeK8tRw_జ్ఞానోదయం on Navratri Series - Day 4 - Kushmanda Devi - Day 180.txt
+  [005] 1wayvr-hpXc  జ్ఞానోదయం on Navratri Series - Day 5 - Skandamata Devi - Day 181
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\005_1wayvr-hpXc_జ్ఞానోదయం on Navratri Series - Day 5 - Skandamata Devi - Day 181.txt
+  [006] UhfDjNPbeLI  జ్ఞానోదయం on Navratri Series - Day 6 - Katyayani Devi by Sowmya Krishna Mohan - Day 182
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\006_UhfDjNPbeLI_జ్ఞానోదయం on Navratri Series - Day 6 - Katyayani Devi by Sowmya Krishna Mohan -.txt
+  [007] 5psxAbyv680  జ్ఞానోదయం on Navratri Series - Day 7 - Kalaratri Devi by Harika Suri - Day 183
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\007_5psxAbyv680_జ్ఞానోదయం on Navratri Series - Day 7 - Kalaratri Devi by Harika Suri - Day 183.txt
+  [008] CQveN5TeLjA  జ్ఞానోదయం on Navratri Series - Day 8 - Maha Gauri by Harika Suri - Day 184
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\008_CQveN5TeLjA_జ్ఞానోదయం on Navratri Series - Day 8 - Maha Gauri by Harika Suri - Day 184.txt
+  [009] ahSB-FpjCI4  జ్ఞానోదయం on Navratri Series - Day 9 - Siddhidhatri by Devi Chekka - Day 185
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\009_ahSB-FpjCI4_జ్ఞానోదయం on Navratri Series - Day 9 - Siddhidhatri by Devi Chekka - Day 185.txt
+  [010] GzMWaEOEk_4  జ్ఞానోదయం on Vijayadasami by Dr. Newton Kondaveti, Founder & Chairman, QLU - Day 186
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\010_GzMWaEOEk_4_జ్ఞానోదయం on Vijayadasami by Dr. Newton Kondaveti, Founder & Chairman, QLU - Day.txt
+  [011] M-uy240FAUM  జ్ఞానోదయం on Vijayadasami (Part 2) by Dr. Newton Kondaveti, Founder & Chairman, QLU - Day 187
+         transcript → playlist_transcripts_PLT6lIcOhPFQq6bULDdr_PQNeG0K0imbzp\011_M-uy240FAUM_జ్ఞానోదయం on Vijayadasami (Part 2) by Dr. Newton Kondaveti, Founder & Chairman,.txt
+
